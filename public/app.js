@@ -395,9 +395,10 @@ const WORKS = [
   {
     type: "filmprep",
     filter: "film",
-    title: "Подготовка к нейрофильму №1",
+    title: "Подготовка к нейрофильму «Мистер и миссис Смит»",
     category: "Кадры для AI-фильма",
-    albumTitle: "Подготовка к кинематографическому нейрофильму №1",
+    albumTitle: "Подготовка к нейрофильму «Мистер и миссис Смит» — Кодион и Анастасия Аникина",
+    description: "Кодион и Анастасия Аникина",
     cover: "/works/film-prep/film-prep-05.jpg",
     coverPosition: "center 40%",
     photos: [
