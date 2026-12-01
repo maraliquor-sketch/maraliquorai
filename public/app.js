@@ -94,6 +94,20 @@ const WORKS = [
     ],
   },
   {
+    type: 'neuro',
+    title: 'Нейрофотосессия №4',
+    category: 'AI · Нейрофотосессия',
+    albumTitle: 'Нейрофотосессия №4',
+    cover: '/works/neuro/neuro-15.jpg',
+    coverPosition: 'center 25%',
+    photos: [
+      ['/works/neuro/neuro-15.jpg', 'Мужчина в длинном коричневом пальто на улице в утреннем тумане'],
+      ['/works/neuro/neuro-12.jpg', 'Мужчина в коричневом пальто с дорожной сумкой на парижской улице'],
+      ['/works/neuro/neuro-14.jpg', 'Мужчина в пальто с сумкой в саванне, позади гепарды'],
+      ['/works/neuro/neuro-13.jpg', 'Мужчина в пальто с сумкой на тротуаре, съёмка сверху'],
+    ],
+  },
+  {
     type: 'prep',
     title: 'Подготовка к нейровидео',
     category: 'AI-генерации',
