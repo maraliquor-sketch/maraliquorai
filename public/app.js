@@ -16,10 +16,12 @@ const CONTACTS = {
 const WORKS = [
   {
     type: "photo",
-    title: "Лиза",
-    category: "Фотосессия",
-    cover: "/works/liza/liza-02.jpg",
-    coverPosition: "center 30%",
+    title: "Кинематографичные фотосессии",
+    category: "Реальная съёмка, без AI",
+    albumTitle: "Кинематографичные офлайн-фотосессии",
+    description: "Настоящие фотосессии, без искусственного интеллекта. Если хотите почувствовать себя героиней кино не только на экране, но и в жизни, проведём для вас красивую киношную съёмку: живые эмоции, движение, свет и атмосфера фильма.",
+    cover: "/works/lilya/lilya-09.jpg",
+    coverPosition: "center 35%",
     photos: [
       [
         "/works/liza/liza-02.jpg",
@@ -32,16 +34,7 @@ const WORKS = [
       [
         "/works/liza/liza-03.jpg",
         "Лиза в кожаном тренче на мощёной улице"
-      ]
-    ]
-  },
-  {
-    type: "photo",
-    title: "Лиля",
-    category: "Фотосессия",
-    cover: "/works/lilya/lilya-09.jpg",
-    coverPosition: "center 35%",
-    photos: [
+      ],
       [
         "/works/lilya/lilya-01.jpg",
         "Лиля в красном платье у старой двери"
@@ -81,16 +74,7 @@ const WORKS = [
       [
         "/works/lilya/lilya-10.jpg",
         "Лиля в красном платье на фоне красного здания"
-      ]
-    ]
-  },
-  {
-    type: "photo",
-    title: "Анастасия",
-    category: "Фотосессия",
-    cover: "/works/anastasia/anastasia-01.jpg",
-    coverPosition: "center 30%",
-    photos: [
+      ],
       [
         "/works/anastasia/anastasia-01.jpg",
         "Анастасия в тёмных очках на карусели"
@@ -786,6 +770,7 @@ WORKS.forEach((w, i) => {
       el('span', { class: 'work__title', text: w.title }),
       el('span', { class: 'work__cat', text: w.category }),
     ]),
+    w.description ? el('p', { class: 'work__desc', text: w.description }) : null,
   ]);
   grid.append(card);
 });
@@ -847,6 +832,7 @@ function openAlbum(work, start) {
   current = work;
   index = start;
   titleEl.textContent = work.albumTitle || 'Фотосессия «' + work.title + '»';
+  titleEl.title = work.description || '';
   prevBtn.hidden = nextBtn.hidden = work.photos.length < 2;
   renderPhoto();
   show();

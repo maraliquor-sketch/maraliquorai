@@ -212,3 +212,4 @@ button { font: inherit; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+.work__desc { margin: -4px 0 0; font-size: 15px; line-height: 1.55; color: var(--muted); max-width: 560px; }
