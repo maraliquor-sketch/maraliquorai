@@ -209,6 +209,22 @@ const WORKS = [
     ],
   },
   {
+    type: 'filmprep',
+    filter: 'film',
+    title: 'Подготовка к нейрофильму',
+    category: 'Кадры для AI-фильма',
+    albumTitle: 'Подготовка к кинематографическому нейрофильму',
+    cover: '/works/film-prep/film-prep-05.jpg',
+    coverPosition: 'center 40%',
+    photos: [
+      ['/works/film-prep/film-prep-05.jpg', 'Мужчина в белой рубашке целится в дымной кухне, кинокадр'],
+      ['/works/film-prep/film-prep-01.jpg', 'Девушка в чёрном платье целится из пистолета в коридоре'],
+      ['/works/film-prep/film-prep-03.jpg', 'Девушка в чёрном платье с широким ремнём целится у окна'],
+      ['/works/film-prep/film-prep-02.jpg', 'Девушка в кожаной куртке целится в полутёмной комнате'],
+      ['/works/film-prep/film-prep-04.jpg', 'Девушка в металлическом топе целится у входа ночью'],
+    ],
+  },
+  {
     type: 'prep',
     title: 'Подготовка к нейровидео',
     category: 'AI-генерации',
@@ -346,7 +362,7 @@ WORKS.forEach((w, i) => {
   const card = el('button', {
     type: 'button',
     class: 'work',
-    'data-type': w.type,
+    'data-type': w.filter || w.type,
     'aria-label': (w.type === 'film' ? 'Смотреть: ' : 'Открыть альбом: ') + w.title,
     onclick: () => (w.type === 'film' ? openVideo(w) : openAlbum(w, 0)),
   }, [
