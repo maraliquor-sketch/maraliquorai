@@ -53,6 +53,21 @@ const WORKS = [
     instagram: 'https://www.instagram.com/reel/DdUmnLasJSD/',
   },
   {
+    type: 'neuro',
+    title: 'Нейрофотосессия',
+    category: 'AI · Нейрофотосессия',
+    albumTitle: 'Нейрофотосессия',
+    cover: '/works/neuro/neuro-02.jpg',
+    coverPosition: 'center 25%',
+    photos: [
+      ['/works/neuro/neuro-02.jpg', 'Девушка в белом костюме спускается по трапу частного самолёта'],
+      ['/works/neuro/neuro-05.jpg', 'Девушка с розовыми волосами в чёрной маске кошки'],
+      ['/works/neuro/neuro-01.jpg', 'Девушка с розовыми волосами в гримёрке со стилистами'],
+      ['/works/neuro/neuro-03.jpg', 'Девушка с белыми крыльями ангела, плёночный кадр'],
+      ['/works/neuro/neuro-04.jpg', 'Девушка пьёт чай за завтраком рядом с жирафом'],
+    ],
+  },
+  {
     type: 'multiverse',
     title: 'Мультивселенная №1',
     category: 'AI · Мультивселенная',
