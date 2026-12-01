@@ -82,6 +82,8 @@ const WORKS = [
       ['/works/multiverse/multiverse-05.jpg', 'Пара читает книгу на сказочной поляне с радугой'],
       ['/works/multiverse/multiverse-06.jpg', 'Пара в заснеженном мультяшном городке'],
       ['/works/multiverse/multiverse-07.jpg', 'Пара синих сказочных человечков гуляет по цветочной тропинке'],
+      ['/works/multiverse/multiverse-14.jpg', 'Пара в образе фиолетовых монстров на фабрике дверей'],
+      ['/works/multiverse/multiverse-15.jpg', 'Пара целуется в бальном зале замка среди монстров'],
       ['/works/multiverse/multiverse-08.jpg', 'Принц примеряет хрустальную туфельку во дворце'],
     ],
   },
