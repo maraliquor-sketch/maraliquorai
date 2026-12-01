@@ -46,6 +46,19 @@ const WORKS = [
     ],
   },
   {
+    type: 'photo',
+    title: 'Анастасия',
+    category: 'Фотосессия',
+    cover: '/works/anastasia/anastasia-01.jpg',
+    coverPosition: 'center 30%',
+    photos: [
+      ['/works/anastasia/anastasia-01.jpg', 'Анастасия в тёмных очках на карусели'],
+      ['/works/anastasia/anastasia-02.jpg', 'Анастасия у ограды карусели'],
+      ['/works/anastasia/anastasia-03.jpg', 'Анастасия улыбается на ступенях в лучах солнца'],
+      ['/works/anastasia/anastasia-04.jpg', 'Анастасия сидит на ступенях в высоких сапогах'],
+    ],
+  },
+  {
     type: 'film',
     title: 'AI-фильм',           // TODO: настоящее название
     category: 'AI-фильм',
@@ -380,19 +393,6 @@ const WORKS = [
       ['/works/multiverse/multiverse-22.jpg', 'Пара с тату и пирсингом в стиле мультсериала на фоне снежного городка'],
       ['/works/multiverse/multiverse-25.jpg', 'Пара в шапках с ушками читает книгу на волшебной поляне'],
       ['/works/multiverse/multiverse-21.jpg', 'Пара в образе мультяшных машин с цепью и тату на дороге в пустыне'],
-    ],
-  },
-  {
-    type: 'photo',
-    title: 'Анастасия',
-    category: 'Фотосессия',
-    cover: '/works/anastasia/anastasia-01.jpg',
-    coverPosition: 'center 30%',
-    photos: [
-      ['/works/anastasia/anastasia-01.jpg', 'Анастасия в тёмных очках на карусели'],
-      ['/works/anastasia/anastasia-02.jpg', 'Анастасия у ограды карусели'],
-      ['/works/anastasia/anastasia-03.jpg', 'Анастасия улыбается на ступенях в лучах солнца'],
-      ['/works/anastasia/anastasia-04.jpg', 'Анастасия сидит на ступенях в высоких сапогах'],
     ],
   },
 ];
