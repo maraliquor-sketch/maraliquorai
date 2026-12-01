@@ -45,7 +45,7 @@ http
       res.writeHead(200, {
         'Content-Type': TYPES[ext] || 'application/octet-stream',
         'Content-Length': stat.size,
-        'Cache-Control': ext === '.html' ? 'no-cache' : 'public, max-age=604800',
+        'Cache-Control': ['.html', '.js', '.css'].includes(ext) ? 'no-cache' : 'public, max-age=604800',
       });
       fs.createReadStream(file).pipe(res);
     });
