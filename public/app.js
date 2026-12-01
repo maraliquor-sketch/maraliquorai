@@ -221,6 +221,31 @@ const WORKS = [
     ],
   },
   {
+    type: 'neuro',
+    title: 'Нейрофотосессия «Теннис»',
+    category: 'AI · Нейрофотосессия',
+    albumTitle: 'Нейрофотосессия «Теннис»',
+    cover: '/works/neuro/neuro-55.jpg',
+    coverPosition: 'center 30%',
+    photos: [
+      ['/works/neuro/neuro-55.jpg', 'Девушка с розовыми волосами замахивается ракеткой, мяч в воздухе'],
+      ['/works/neuro/neuro-52.jpg', 'Девушка с розовыми волосами в кепке с ракеткой у сетки в контровом свете'],
+      ['/works/neuro/neuro-53.jpg', 'Девушка с розовыми волосами красит губы на полу ванной комнаты, плёночный кадр'],
+    ],
+  },
+  {
+    type: 'neuro',
+    title: 'Нейрофотосессия «Белый лев»',
+    category: 'AI · Нейрофотосессия',
+    albumTitle: 'Нейрофотосессия «Белый лев»',
+    cover: '/works/neuro/neuro-56.jpg',
+    coverPosition: 'center 30%',
+    photos: [
+      ['/works/neuro/neuro-56.jpg', 'Девушка в белом пальто прислонилась к белому льву ночью'],
+      ['/works/neuro/neuro-54.jpg', 'Портрет девушки, лицо наполовину скрыто теннисной ракеткой'],
+    ],
+  },
+  {
     type: 'filmprep',
     filter: 'film',
     title: 'Подготовка к нейрофильму №1',
