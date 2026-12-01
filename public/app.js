@@ -15,386 +15,698 @@ const CONTACTS = {
 // Работы. Порядок здесь = порядок на сайте.
 const WORKS = [
   {
-    type: 'photo',
-    title: 'Лиза',
-    category: 'Фотосессия',
-    cover: '/works/liza/liza-02.jpg',
-    coverPosition: 'center 30%',
+    type: "photo",
+    title: "Лиза",
+    category: "Фотосессия",
+    cover: "/works/liza/liza-02.jpg",
+    coverPosition: "center 30%",
     photos: [
-      ['/works/liza/liza-02.jpg', 'Лиза, чёрно-белый портрет на улице'],
-      ['/works/liza/liza-01.jpg', 'Лиза в коричневом платье, вечерний кадр'],
-      ['/works/liza/liza-03.jpg', 'Лиза в кожаном тренче на мощёной улице'],
-    ],
+      [
+        "/works/liza/liza-02.jpg",
+        "Лиза, чёрно-белый портрет на улице"
+      ],
+      [
+        "/works/liza/liza-01.jpg",
+        "Лиза в коричневом платье, вечерний кадр"
+      ],
+      [
+        "/works/liza/liza-03.jpg",
+        "Лиза в кожаном тренче на мощёной улице"
+      ]
+    ]
   },
   {
-    type: 'photo',
-    title: 'Лиля',
-    category: 'Фотосессия',
-    cover: '/works/lilya/lilya-09.jpg',
-    coverPosition: 'center 35%',
+    type: "photo",
+    title: "Лиля",
+    category: "Фотосессия",
+    cover: "/works/lilya/lilya-09.jpg",
+    coverPosition: "center 35%",
     photos: [
-      ['/works/lilya/lilya-01.jpg', 'Лиля в красном платье у старой двери'],
-      ['/works/lilya/lilya-02.jpg', 'Лиля в белом платье вечером'],
-      ['/works/lilya/lilya-03.jpg', 'Лиля в белом платье и тёмных очках на улице'],
-      ['/works/lilya/lilya-04.jpg', 'Лиля в красном платье сидит у двери'],
-      ['/works/lilya/lilya-05.jpg', 'Лиля в красном платье с открытой спиной'],
-      ['/works/lilya/lilya-06.jpg', 'Лиля в красном платье у стены с плющом'],
-      ['/works/lilya/lilya-07.jpg', 'Лиля в красном платье на деревянном настиле'],
-      ['/works/lilya/lilya-08.jpg', 'Лиля оглядывается через плечо у фонаря'],
-      ['/works/lilya/lilya-09.jpg', 'Лиля в профиль в зелёной оранжерее'],
-      ['/works/lilya/lilya-10.jpg', 'Лиля в красном платье на фоне красного здания'],
-    ],
+      [
+        "/works/lilya/lilya-01.jpg",
+        "Лиля в красном платье у старой двери"
+      ],
+      [
+        "/works/lilya/lilya-02.jpg",
+        "Лиля в белом платье вечером"
+      ],
+      [
+        "/works/lilya/lilya-03.jpg",
+        "Лиля в белом платье и тёмных очках на улице"
+      ],
+      [
+        "/works/lilya/lilya-04.jpg",
+        "Лиля в красном платье сидит у двери"
+      ],
+      [
+        "/works/lilya/lilya-05.jpg",
+        "Лиля в красном платье с открытой спиной"
+      ],
+      [
+        "/works/lilya/lilya-06.jpg",
+        "Лиля в красном платье у стены с плющом"
+      ],
+      [
+        "/works/lilya/lilya-07.jpg",
+        "Лиля в красном платье на деревянном настиле"
+      ],
+      [
+        "/works/lilya/lilya-08.jpg",
+        "Лиля оглядывается через плечо у фонаря"
+      ],
+      [
+        "/works/lilya/lilya-09.jpg",
+        "Лиля в профиль в зелёной оранжерее"
+      ],
+      [
+        "/works/lilya/lilya-10.jpg",
+        "Лиля в красном платье на фоне красного здания"
+      ]
+    ]
   },
   {
-    type: 'photo',
-    title: 'Анастасия',
-    category: 'Фотосессия',
-    cover: '/works/anastasia/anastasia-01.jpg',
-    coverPosition: 'center 30%',
+    type: "photo",
+    title: "Анастасия",
+    category: "Фотосессия",
+    cover: "/works/anastasia/anastasia-01.jpg",
+    coverPosition: "center 30%",
     photos: [
-      ['/works/anastasia/anastasia-01.jpg', 'Анастасия в тёмных очках на карусели'],
-      ['/works/anastasia/anastasia-02.jpg', 'Анастасия у ограды карусели'],
-      ['/works/anastasia/anastasia-03.jpg', 'Анастасия улыбается на ступенях в лучах солнца'],
-      ['/works/anastasia/anastasia-04.jpg', 'Анастасия сидит на ступенях в высоких сапогах'],
-    ],
+      [
+        "/works/anastasia/anastasia-01.jpg",
+        "Анастасия в тёмных очках на карусели"
+      ],
+      [
+        "/works/anastasia/anastasia-02.jpg",
+        "Анастасия у ограды карусели"
+      ],
+      [
+        "/works/anastasia/anastasia-03.jpg",
+        "Анастасия улыбается на ступенях в лучах солнца"
+      ],
+      [
+        "/works/anastasia/anastasia-04.jpg",
+        "Анастасия сидит на ступенях в высоких сапогах"
+      ]
+    ]
   },
   {
-    type: 'film',
-    title: 'AI-фильм',           // TODO: настоящее название
-    category: 'AI-фильм',
-    youtube: 'Z5zKXZOUIFE',
-    instagram: 'https://www.instagram.com/reel/DdUmnLasJSD/',
+    type: "film",
+    title: "AI-фильм",
+    category: "AI-фильм",
+    youtube: "Z5zKXZOUIFE",
+    instagram: "https://www.instagram.com/reel/DdUmnLasJSD/"
   },
   {
-    type: 'neuro',
-    title: 'Оксимирон',
-    category: 'AI · Нейрофотосессия',
-    albumTitle: 'Оксимирон — нейрофотосессия',
-    cover: '/works/neuro/neuro-30.jpg',
-    coverPosition: 'center 25%',
+    type: "neuro",
+    title: "Нейрофотосессии",
+    category: "AI · Нейрофотосессия",
+    albumTitle: "Нейрофотосессии",
+    cover: "/works/neuro/neuro-39.jpg",
+    coverPosition: "center 25%",
     photos: [
-      ['/works/neuro/neuro-30.jpg', 'Нейрофотосессия: мужчина в куртке ночью в дымке и бликах света'],
-      ['/works/neuro/neuro-29.jpg', 'Нейрофотосессия: портрет через стекло у кирпичной стены'],
-      ['/works/neuro/neuro-28.jpg', 'Нейрофотосессия: портрет через пыльное стекло с бликом'],
-      ['/works/neuro/neuro-32.jpg', 'Нейрофотосессия: мужчина в серой куртке у ночного магазина'],
-      ['/works/neuro/neuro-31.jpg', 'Нейрофотосессия: мужчина в чёрном костюме сидит на бордюре днём'],
-      ['/works/neuro/neuro-45.jpg', 'Нейрофотосессия: мужчина в профиль у микрофона на сцене в лучах прожекторов'],
-      ['/works/neuro/neuro-44.jpg', 'Нейрофотосессия: мужчина в пальто на сцене под прожектором после концерта'],
-      ['/works/neuro/neuro-43.jpg', 'Нейрофотосессия: мужчина у микрофона, двойная экспозиция с пустым залом'],
-      ['/works/neuro/neuro-46.jpg', 'Нейрофотосессия: мужчина в чёрном пальто с микрофоном на солнечной улице'],
-      ['/works/neuro/neuro-48.jpg', 'Нейрофотосессия: чёрно-белый портрет, двойная экспозиция анфас и профиль в дыму'],
-      ['/works/neuro/neuro-50.jpg', 'Нейрофотосессия: мужчина в пальто в мраморном зале под лучом света с люстры'],
-      ['/works/neuro/neuro-51.jpg', 'Нейрофотосессия: мужчина в чёрном пальто у мраморного саркофага за ограждением'],
-      ['/works/neuro/neuro-49.jpg', 'Нейрофотосессия: портрет на сером фоне и кадр в красном мраморном зале'],
-      ['/works/neuro/neuro-47.jpg', 'Нейрофотосессия: мужчина с микрофоном под водой в лучах света'],
-    ],
+      [
+        "/works/neuro/neuro-30.jpg",
+        "Нейрофотосессия: мужчина в куртке ночью в дымке и бликах света"
+      ],
+      [
+        "/works/neuro/neuro-29.jpg",
+        "Нейрофотосессия: портрет через стекло у кирпичной стены"
+      ],
+      [
+        "/works/neuro/neuro-28.jpg",
+        "Нейрофотосессия: портрет через пыльное стекло с бликом"
+      ],
+      [
+        "/works/neuro/neuro-32.jpg",
+        "Нейрофотосессия: мужчина в серой куртке у ночного магазина"
+      ],
+      [
+        "/works/neuro/neuro-31.jpg",
+        "Нейрофотосессия: мужчина в чёрном костюме сидит на бордюре днём"
+      ],
+      [
+        "/works/neuro/neuro-45.jpg",
+        "Нейрофотосессия: мужчина в профиль у микрофона на сцене в лучах прожекторов"
+      ],
+      [
+        "/works/neuro/neuro-44.jpg",
+        "Нейрофотосессия: мужчина в пальто на сцене под прожектором после концерта"
+      ],
+      [
+        "/works/neuro/neuro-43.jpg",
+        "Нейрофотосессия: мужчина у микрофона, двойная экспозиция с пустым залом"
+      ],
+      [
+        "/works/neuro/neuro-46.jpg",
+        "Нейрофотосессия: мужчина в чёрном пальто с микрофоном на солнечной улице"
+      ],
+      [
+        "/works/neuro/neuro-48.jpg",
+        "Нейрофотосессия: чёрно-белый портрет, двойная экспозиция анфас и профиль в дыму"
+      ],
+      [
+        "/works/neuro/neuro-50.jpg",
+        "Нейрофотосессия: мужчина в пальто в мраморном зале под лучом света с люстры"
+      ],
+      [
+        "/works/neuro/neuro-51.jpg",
+        "Нейрофотосессия: мужчина в чёрном пальто у мраморного саркофага за ограждением"
+      ],
+      [
+        "/works/neuro/neuro-49.jpg",
+        "Нейрофотосессия: портрет на сером фоне и кадр в красном мраморном зале"
+      ],
+      [
+        "/works/neuro/neuro-47.jpg",
+        "Нейрофотосессия: мужчина с микрофоном под водой в лучах света"
+      ],
+      [
+        "/works/neuro/neuro-39.jpg",
+        "Девушка верхом на белой корове, позади люди с фонарями, ночь"
+      ],
+      [
+        "/works/neuro/neuro-38.jpg",
+        "Девушка сидит на мокром асфальте перед белой коровой в лучах фонарей"
+      ],
+      [
+        "/works/neuro/neuro-40.jpg",
+        "Девушка в белой рубашке на белой корове под прожекторами"
+      ],
+      [
+        "/works/neuro/neuro-41.jpg",
+        "Девушка в белой рубашке рядом с белой лошадью ночью"
+      ],
+      [
+        "/works/neuro/neuro-42.jpg",
+        "Девушка в белом халате прислонилась к лежащей белой корове"
+      ],
+      [
+        "/works/neuro/neuro-02.jpg",
+        "Девушка в белом костюме спускается по трапу частного самолёта"
+      ],
+      [
+        "/works/neuro/neuro-05.jpg",
+        "Девушка с розовыми волосами в чёрной маске кошки"
+      ],
+      [
+        "/works/neuro/neuro-09.jpg",
+        "Девушка в образе женщины-кошки на крыше над Парижем"
+      ],
+      [
+        "/works/neuro/neuro-08.jpg",
+        "Девушка в маске кошки тянется вдоль парапета на крыше"
+      ],
+      [
+        "/works/neuro/neuro-01.jpg",
+        "Девушка с розовыми волосами в гримёрке со стилистами"
+      ],
+      [
+        "/works/neuro/neuro-03.jpg",
+        "Девушка с белыми крыльями ангела, плёночный кадр"
+      ],
+      [
+        "/works/neuro/neuro-04.jpg",
+        "Девушка пьёт чай за завтраком рядом с жирафом"
+      ],
+      [
+        "/works/neuro/neuro-06.jpg",
+        "Девушка в кожаном пиджаке и красных туфлях на улице Нью-Йорка"
+      ],
+      [
+        "/works/neuro/neuro-07.jpg",
+        "Девушка с украшениями прикуривает от спички, тёплый свет"
+      ],
+      [
+        "/works/neuro/neuro-15.jpg",
+        "Мужчина в длинном коричневом пальто на улице в утреннем тумане"
+      ],
+      [
+        "/works/neuro/neuro-12.jpg",
+        "Мужчина в коричневом пальто с дорожной сумкой на парижской улице"
+      ],
+      [
+        "/works/neuro/neuro-14.jpg",
+        "Мужчина в пальто с сумкой в саванне, позади гепарды"
+      ],
+      [
+        "/works/neuro/neuro-13.jpg",
+        "Мужчина в пальто с сумкой на тротуаре, съёмка сверху"
+      ],
+      [
+        "/works/neuro/neuro-17.jpg",
+        "Баскетболист в белой форме висит на кольце на фоне небоскрёбов"
+      ],
+      [
+        "/works/neuro/neuro-16.jpg",
+        "Баскетболист в красной форме оглядывается на уличной площадке"
+      ],
+      [
+        "/works/neuro/neuro-22.jpg",
+        "Брюнетка в меховой накидке на барном стуле в тёплом ретро-баре"
+      ],
+      [
+        "/works/neuro/neuro-21.jpg",
+        "Брюнетка в шубе и длинном платье у барной стойки"
+      ],
+      [
+        "/works/neuro/neuro-20.jpg",
+        "Брюнетка в меховой накидке сидит на белом подиуме, студия"
+      ],
+      [
+        "/works/neuro/neuro-19.jpg",
+        "Брюнетка в меховой накидке на корточках, студийный кадр"
+      ],
+      [
+        "/works/neuro/neuro-18.jpg",
+        "Брюнетка в меховой куртке сидит на бордюре ночью, вспышка"
+      ],
+      [
+        "/works/neuro/neuro-55.jpg",
+        "Девушка с розовыми волосами замахивается ракеткой, мяч в воздухе"
+      ],
+      [
+        "/works/neuro/neuro-52.jpg",
+        "Девушка с розовыми волосами в кепке с ракеткой у сетки в контровом свете"
+      ],
+      [
+        "/works/neuro/neuro-53.jpg",
+        "Девушка с розовыми волосами красит губы на полу ванной комнаты, плёночный кадр"
+      ],
+      [
+        "/works/neuro/neuro-56.jpg",
+        "Девушка в белом пальто прислонилась к белому льву ночью"
+      ],
+      [
+        "/works/neuro/neuro-54.jpg",
+        "Портрет девушки, лицо наполовину скрыто теннисной ракеткой"
+      ]
+    ]
   },
   {
-    type: 'neuro',
-    title: 'Миронова',
-    category: 'AI · Нейрофотосессия',
-    albumTitle: 'Миронова — нейрофотосессия',
-    cover: '/works/neuro/neuro-39.jpg',
-    coverPosition: 'center 25%',
+    type: "neuro",
+    title: "Беременная нейрофотосессия",
+    category: "AI · Беременность",
+    albumTitle: "Беременная нейрофотосессия",
+    cover: "/works/neuro/neuro-27.jpg",
+    coverPosition: "center 25%",
     photos: [
-      ['/works/neuro/neuro-39.jpg', 'Девушка верхом на белой корове, позади люди с фонарями, ночь'],
-      ['/works/neuro/neuro-38.jpg', 'Девушка сидит на мокром асфальте перед белой коровой в лучах фонарей'],
-      ['/works/neuro/neuro-40.jpg', 'Девушка в белой рубашке на белой корове под прожекторами'],
-      ['/works/neuro/neuro-41.jpg', 'Девушка в белой рубашке рядом с белой лошадью ночью'],
-      ['/works/neuro/neuro-42.jpg', 'Девушка в белом халате прислонилась к лежащей белой корове'],
-    ],
+      [
+        "/works/neuro/neuro-27.jpg",
+        "Беременная девушка в кремовом платье в поле на закате"
+      ],
+      [
+        "/works/neuro/neuro-26.jpg",
+        "Силуэт беременной девушки в длинном платье против солнца"
+      ],
+      [
+        "/works/neuro/neuro-25.jpg",
+        "Беременная девушка в кроп-топе и юбке в высокой траве"
+      ],
+      [
+        "/works/neuro/neuro-23.jpg",
+        "Беременная девушка в кремовом костюме идёт по полю"
+      ],
+      [
+        "/works/neuro/neuro-24.jpg",
+        "Девушка в кремовом платье кружится в поле, волосы на ветру"
+      ],
+      [
+        "/works/neuro/neuro-35.jpg",
+        "Чёрно-белый кадр: беременная блондинка в джинсах с поднятой рукой в поле"
+      ],
+      [
+        "/works/neuro/neuro-33.jpg",
+        "Чёрно-белый кадр: беременная блондинка в кружевном платье, платке и очках"
+      ],
+      [
+        "/works/neuro/neuro-34.jpg",
+        "Чёрно-белый кадр: беременная блондинка в высокой траве на фоне облаков"
+      ],
+      [
+        "/works/neuro/neuro-36.jpg",
+        "Беременная шатенка в бежевом платье оглядывается в поле на закате"
+      ],
+      [
+        "/works/neuro/neuro-37.jpg",
+        "Беременная шатенка в профиль идёт по полю, волосы на ветру"
+      ]
+    ]
   },
   {
-    type: 'neuro',
-    title: 'Нейрофотосессия №1',
-    category: 'AI · Нейрофотосессия',
-    albumTitle: 'Нейрофотосессия №1',
-    cover: '/works/neuro/neuro-02.jpg',
-    coverPosition: 'center 25%',
+    type: "brand",
+    title: "Бренд одежды",
+    category: "Для брендов",
+    albumTitle: "Фотосессия для бренда одежды",
+    cover: "/works/brand-clothing/brand-03.jpg",
+    coverPosition: "center 25%",
     photos: [
-      ['/works/neuro/neuro-02.jpg', 'Девушка в белом костюме спускается по трапу частного самолёта'],
-      ['/works/neuro/neuro-05.jpg', 'Девушка с розовыми волосами в чёрной маске кошки'],
-      ['/works/neuro/neuro-09.jpg', 'Девушка в образе женщины-кошки на крыше над Парижем'],
-      ['/works/neuro/neuro-08.jpg', 'Девушка в маске кошки тянется вдоль парапета на крыше'],
-      ['/works/neuro/neuro-01.jpg', 'Девушка с розовыми волосами в гримёрке со стилистами'],
-      ['/works/neuro/neuro-03.jpg', 'Девушка с белыми крыльями ангела, плёночный кадр'],
-      ['/works/neuro/neuro-04.jpg', 'Девушка пьёт чай за завтраком рядом с жирафом'],
-    ],
+      [
+        "/works/brand-clothing/brand-03.jpg",
+        "Модель в полосатом льняном костюме в белой арке на фоне моря"
+      ],
+      [
+        "/works/brand-clothing/brand-04.jpg",
+        "Модель в полосатой рубашке на белой террасе у моря"
+      ],
+      [
+        "/works/brand-clothing/brand-01.jpg",
+        "Модель в полосатом костюме идёт по камням мимо старых лодок"
+      ],
+      [
+        "/works/brand-clothing/brand-02.jpg",
+        "Модель в полосатом костюме у лодок на каменистом берегу"
+      ]
+    ]
   },
   {
-    type: 'neuro',
-    title: 'Нейрофотосессия №2',
-    category: 'AI · Нейрофотосессия',
-    albumTitle: 'Нейрофотосессия №2',
-    cover: '/works/neuro/neuro-06.jpg',
-    coverPosition: 'center 30%',
+    type: "model",
+    title: "Модель",
+    category: "AI-модель",
+    albumTitle: "Модель",
+    cover: "/works/model/model-05.jpg",
+    coverPosition: "center 30%",
     photos: [
-      ['/works/neuro/neuro-06.jpg', 'Девушка в кожаном пиджаке и красных туфлях на улице Нью-Йорка'],
-      ['/works/neuro/neuro-07.jpg', 'Девушка с украшениями прикуривает от спички, тёплый свет'],
-    ],
+      [
+        "/works/model/model-05.jpg",
+        "Модель рядом с белой лошадью на фоне голубого неба"
+      ],
+      [
+        "/works/model/model-01.jpg",
+        "Модель в белой футболке у белой лошади на пляже"
+      ],
+      [
+        "/works/model/model-02.jpg",
+        "Профиль модели рядом с мордой лошади"
+      ],
+      [
+        "/works/model/model-03.jpg",
+        "Белая лошадь у моря, на переднем плане волосы модели"
+      ],
+      [
+        "/works/model/model-04.jpg",
+        "Модель и лошадь со спины смотрят на море"
+      ]
+    ]
   },
   {
-    type: 'neuro',
-    title: 'Нейрофотосессия №4',
-    category: 'AI · Нейрофотосессия',
-    albumTitle: 'Нейрофотосессия №4',
-    cover: '/works/neuro/neuro-15.jpg',
-    coverPosition: 'center 25%',
+    type: "filmprep",
+    filter: "film",
+    title: "Подготовка к нейрофильму №1",
+    category: "Кадры для AI-фильма",
+    albumTitle: "Подготовка к кинематографическому нейрофильму №1",
+    cover: "/works/film-prep/film-prep-05.jpg",
+    coverPosition: "center 40%",
     photos: [
-      ['/works/neuro/neuro-15.jpg', 'Мужчина в длинном коричневом пальто на улице в утреннем тумане'],
-      ['/works/neuro/neuro-12.jpg', 'Мужчина в коричневом пальто с дорожной сумкой на парижской улице'],
-      ['/works/neuro/neuro-14.jpg', 'Мужчина в пальто с сумкой в саванне, позади гепарды'],
-      ['/works/neuro/neuro-13.jpg', 'Мужчина в пальто с сумкой на тротуаре, съёмка сверху'],
-      ['/works/neuro/neuro-17.jpg', 'Баскетболист в белой форме висит на кольце на фоне небоскрёбов'],
-      ['/works/neuro/neuro-16.jpg', 'Баскетболист в красной форме оглядывается на уличной площадке'],
-    ],
+      [
+        "/works/film-prep/film-prep-05.jpg",
+        "Мужчина в белой рубашке целится в дымной кухне, кинокадр"
+      ],
+      [
+        "/works/film-prep/film-prep-01.jpg",
+        "Девушка в чёрном платье целится из пистолета в коридоре"
+      ],
+      [
+        "/works/film-prep/film-prep-03.jpg",
+        "Девушка в чёрном платье с широким ремнём целится у окна"
+      ],
+      [
+        "/works/film-prep/film-prep-02.jpg",
+        "Девушка в кожаной куртке целится в полутёмной комнате"
+      ],
+      [
+        "/works/film-prep/film-prep-04.jpg",
+        "Девушка в металлическом топе целится у входа ночью"
+      ]
+    ]
   },
   {
-    type: 'neuro',
-    title: 'Нейрофотосессия №5',
-    category: 'AI · Нейрофотосессия',
-    albumTitle: 'Нейрофотосессия №5',
-    cover: '/works/neuro/neuro-22.jpg',
-    coverPosition: 'center 30%',
+    type: "filmprep",
+    filter: "film",
+    title: "Подготовка к нейрофильму №2",
+    category: "Кадры для AI-фильма",
+    albumTitle: "Подготовка к нейрофильму №2",
+    cover: "/works/film-prep/film-prep-18.jpg",
+    coverPosition: "center 30%",
     photos: [
-      ['/works/neuro/neuro-22.jpg', 'Брюнетка в меховой накидке на барном стуле в тёплом ретро-баре'],
-      ['/works/neuro/neuro-21.jpg', 'Брюнетка в шубе и длинном платье у барной стойки'],
-      ['/works/neuro/neuro-20.jpg', 'Брюнетка в меховой накидке сидит на белом подиуме, студия'],
-      ['/works/neuro/neuro-19.jpg', 'Брюнетка в меховой накидке на корточках, студийный кадр'],
-      ['/works/neuro/neuro-18.jpg', 'Брюнетка в меховой куртке сидит на бордюре ночью, вспышка'],
-    ],
+      [
+        "/works/film-prep/film-prep-18.jpg",
+        "Блондинка в очках и юбке-карандаш на заводской площадке в сумерках"
+      ],
+      [
+        "/works/film-prep/film-prep-16.jpg",
+        "Блондинка в очках в профиль, ночной кинокадр"
+      ],
+      [
+        "/works/film-prep/film-prep-17.jpg",
+        "Блондинка в очках и чёрной куртке смотрит вверх, ночь"
+      ],
+      [
+        "/works/film-prep/film-prep-19.jpg",
+        "Блондинка в очках у перил на фоне резервуара с водой"
+      ]
+    ]
   },
   {
-    type: 'neuro',
-    title: 'В ожидании №1',
-    category: 'AI · Беременность',
-    albumTitle: 'В ожидании №1 — нейрофотосессия для беременных',
-    cover: '/works/neuro/neuro-27.jpg',
-    coverPosition: 'center 25%',
+    type: "filmprep",
+    filter: "film",
+    title: "Подготовка к клипу",
+    category: "Кадры для AI-клипа",
+    albumTitle: "Подготовка к нейроклипу",
+    cover: "/works/film-prep/film-prep-06.jpg",
+    coverPosition: "center 55%",
     photos: [
-      ['/works/neuro/neuro-27.jpg', 'Беременная девушка в кремовом платье в поле на закате'],
-      ['/works/neuro/neuro-26.jpg', 'Силуэт беременной девушки в длинном платье против солнца'],
-      ['/works/neuro/neuro-25.jpg', 'Беременная девушка в кроп-топе и юбке в высокой траве'],
-      ['/works/neuro/neuro-23.jpg', 'Беременная девушка в кремовом костюме идёт по полю'],
-      ['/works/neuro/neuro-24.jpg', 'Девушка в кремовом платье кружится в поле, волосы на ветру'],
-    ],
+      [
+        "/works/film-prep/film-prep-06.jpg",
+        "Пара в белой лодке среди лебедей в затопленном лесу"
+      ],
+      [
+        "/works/film-prep/film-prep-11.jpg",
+        "Мужчина гребёт в лодке среди лебедей и высоких деревьев"
+      ],
+      [
+        "/works/film-prep/film-prep-07.jpg",
+        "Девушка в белом платье с чемоданами у ретро-машины, вид с балкона"
+      ],
+      [
+        "/works/film-prep/film-prep-08.jpg",
+        "Блондинка в сером платье идёт под дождём по деревянному мосту"
+      ],
+      [
+        "/works/film-prep/film-prep-12.jpg",
+        "Девушка в красном купальнике бежит к волнам среди чаек"
+      ],
+      [
+        "/works/film-prep/film-prep-13.jpg",
+        "Блондинка в коричневом пальто на ночной улице"
+      ],
+      [
+        "/works/film-prep/film-prep-14.jpg",
+        "Блондинка в красном платье на колесе обозрения ночью"
+      ],
+      [
+        "/works/film-prep/film-prep-15.jpg",
+        "Мужчина в кепке и куртке стоит посреди ночной улицы"
+      ],
+      [
+        "/works/film-prep/film-prep-09.jpg",
+        "Пожилая дама с локонами в кресле у окна"
+      ],
+      [
+        "/works/film-prep/film-prep-10.jpg",
+        "Седой мужчина читает книгу в кресле в старинной гостиной"
+      ]
+    ]
   },
   {
-    type: 'neuro',
-    title: 'В ожидании №2',
-    category: 'AI · Беременность',
-    albumTitle: 'В ожидании №2 — нейрофотосессия для беременных',
-    cover: '/works/neuro/neuro-35.jpg',
-    coverPosition: 'center 25%',
+    type: "prep",
+    title: "Подготовка к нейровидео",
+    category: "AI-генерации",
+    albumTitle: "Подготовка к нейровидео",
+    cover: "/works/prep/prep-03.jpg",
+    coverPosition: "center 30%",
     photos: [
-      ['/works/neuro/neuro-35.jpg', 'Чёрно-белый кадр: беременная блондинка в джинсах с поднятой рукой в поле'],
-      ['/works/neuro/neuro-33.jpg', 'Чёрно-белый кадр: беременная блондинка в кружевном платье, платке и очках'],
-      ['/works/neuro/neuro-34.jpg', 'Чёрно-белый кадр: беременная блондинка в высокой траве на фоне облаков'],
-    ],
+      [
+        "/works/prep/prep-03.jpg",
+        "Мужчина с четырёх ракурсов: анфас, вполоборота, профиль, взгляд вниз"
+      ],
+      [
+        "/works/prep/prep-01.jpg",
+        "Портрет улыбающегося мужчины на светлом фоне"
+      ],
+      [
+        "/works/prep/prep-02.jpg",
+        "Портрет улыбающейся девушки-блондинки на светлом фоне"
+      ],
+      [
+        "/works/prep/prep-07.jpg",
+        "Портрет девушки с розовыми волосами на светлом фоне"
+      ],
+      [
+        "/works/prep/prep-09.jpg",
+        "Девушка с восьми ракурсов: портреты и в полный рост в чёрном образе"
+      ],
+      [
+        "/works/prep/prep-10.jpg",
+        "Девушка без макияжа с трёх ракурсов: анфас, 3/4, профиль"
+      ],
+      [
+        "/works/prep/prep-04.jpg",
+        "Девочка с пяти ракурсов: портрет, в полный рост, профиль, 3/4, вид сбоку"
+      ],
+      [
+        "/works/prep/prep-06.jpg",
+        "Портрет девочки в бежевой рубашке"
+      ],
+      [
+        "/works/prep/prep-05.jpg",
+        "Профиль девочки в бежевой рубашке"
+      ],
+      [
+        "/works/prep/prep-08.jpg",
+        "Девочка в бежевой рубашке в полный рост"
+      ]
+    ]
   },
   {
-    type: 'neuro',
-    title: 'В ожидании №3',
-    category: 'AI · Беременность',
-    albumTitle: 'В ожидании №3 — нейрофотосессия для беременных',
-    cover: '/works/neuro/neuro-36.jpg',
-    coverPosition: 'center 25%',
+    type: "multiverse",
+    title: "Мультивселенная №1",
+    category: "AI · Мультивселенная",
+    albumTitle: "Мультивселенная №1",
+    cover: "/works/multiverse/multiverse-02.jpg",
+    coverPosition: "center 35%",
     photos: [
-      ['/works/neuro/neuro-36.jpg', 'Беременная шатенка в бежевом платье оглядывается в поле на закате'],
-      ['/works/neuro/neuro-37.jpg', 'Беременная шатенка в профиль идёт по полю, волосы на ветру'],
-    ],
+      [
+        "/works/multiverse/multiverse-02.jpg",
+        "Пара с собакой убегает от лесных чудищ, мультяшный стиль"
+      ],
+      [
+        "/works/multiverse/multiverse-11.jpg",
+        "Пара с собакой в готическом особняке"
+      ],
+      [
+        "/works/multiverse/multiverse-13.jpg",
+        "Пара гуляет по тропической улице, собака в образе инопланетного зверька"
+      ],
+      [
+        "/works/multiverse/multiverse-10.jpg",
+        "Пара с собакой готовит на кухне, стиль компьютерной игры"
+      ],
+      [
+        "/works/multiverse/multiverse-12.jpg",
+        "Пара в школьной форме волшебников с собакой на руках"
+      ],
+      [
+        "/works/multiverse/multiverse-01.jpg",
+        "Пара и собака в образе мультяшных машин на дороге в пустыне"
+      ],
+      [
+        "/works/multiverse/multiverse-03.jpg",
+        "Пара с собакой читает книгу на волшебной поляне"
+      ],
+      [
+        "/works/multiverse/multiverse-04.jpg",
+        "Пара с собакой в баре, жёлтый мультяшный стиль"
+      ]
+    ]
   },
   {
-    type: 'brand',
-    title: 'Бренд одежды',
-    category: 'Для брендов',
-    albumTitle: 'Фотосессия для бренда одежды',
-    cover: '/works/brand-clothing/brand-03.jpg',
-    coverPosition: 'center 25%',
+    type: "multiverse",
+    title: "Мультивселенная №2",
+    category: "AI · Мультивселенная",
+    albumTitle: "Мультивселенная №2",
+    cover: "/works/multiverse/multiverse-07.jpg",
+    coverPosition: "center 30%",
     photos: [
-      ['/works/brand-clothing/brand-03.jpg', 'Модель в полосатом льняном костюме в белой арке на фоне моря'],
-      ['/works/brand-clothing/brand-04.jpg', 'Модель в полосатой рубашке на белой террасе у моря'],
-      ['/works/brand-clothing/brand-01.jpg', 'Модель в полосатом костюме идёт по камням мимо старых лодок'],
-      ['/works/brand-clothing/brand-02.jpg', 'Модель в полосатом костюме у лодок на каменистом берегу'],
-    ],
+      [
+        "/works/multiverse/multiverse-09.jpg",
+        "Пара в походной одежде убегает от лесных чудищ"
+      ],
+      [
+        "/works/multiverse/multiverse-05.jpg",
+        "Пара читает книгу на сказочной поляне с радугой"
+      ],
+      [
+        "/works/multiverse/multiverse-06.jpg",
+        "Пара в заснеженном мультяшном городке"
+      ],
+      [
+        "/works/multiverse/multiverse-07.jpg",
+        "Пара синих сказочных человечков гуляет по цветочной тропинке"
+      ],
+      [
+        "/works/multiverse/multiverse-14.jpg",
+        "Пара в образе фиолетовых монстров на фабрике дверей"
+      ],
+      [
+        "/works/multiverse/multiverse-15.jpg",
+        "Пара целуется в бальном зале замка среди монстров"
+      ],
+      [
+        "/works/multiverse/multiverse-08.jpg",
+        "Принц примеряет хрустальную туфельку во дворце"
+      ]
+    ]
   },
   {
-    type: 'model',
-    title: 'Модель',
-    category: 'AI-модель',
-    albumTitle: 'Модель',
-    cover: '/works/model/model-05.jpg',
-    coverPosition: 'center 30%',
+    type: "multiverse",
+    title: "Мультивселенная №3",
+    category: "AI · Мультивселенная",
+    albumTitle: "Мультивселенная №3",
+    cover: "/works/multiverse/multiverse-19.jpg",
+    coverPosition: "center 30%",
     photos: [
-      ['/works/model/model-05.jpg', 'Модель рядом с белой лошадью на фоне голубого неба'],
-      ['/works/model/model-01.jpg', 'Модель в белой футболке у белой лошади на пляже'],
-      ['/works/model/model-02.jpg', 'Профиль модели рядом с мордой лошади'],
-      ['/works/model/model-03.jpg', 'Белая лошадь у моря, на переднем плане волосы модели'],
-      ['/works/model/model-04.jpg', 'Модель и лошадь со спины смотрят на море'],
-    ],
+      [
+        "/works/multiverse/multiverse-19.jpg",
+        "Пара в образе русалки и парня в очках на закате у замка"
+      ],
+      [
+        "/works/multiverse/multiverse-16.jpg",
+        "Пара в образе кукол в розовом кукольном доме"
+      ],
+      [
+        "/works/multiverse/multiverse-18.jpg",
+        "Пара в образе красавицы и чудовища в бальном зале"
+      ],
+      [
+        "/works/multiverse/multiverse-17.jpg",
+        "Пара в образе розового и синего пришельцев, мультяшный стиль"
+      ],
+      [
+        "/works/multiverse/multiverse-20.jpg",
+        "Пара в образе монстров на свидании в суши-баре"
+      ]
+    ]
   },
   {
-    type: 'neuro',
-    title: 'Нейрофотосессия «Теннис»',
-    category: 'AI · Нейрофотосессия',
-    albumTitle: 'Нейрофотосессия «Теннис»',
-    cover: '/works/neuro/neuro-55.jpg',
-    coverPosition: 'center 30%',
+    type: "multiverse",
+    title: "Мультивселенная №4",
+    category: "AI · Мультивселенная",
+    albumTitle: "Мультивселенная №4",
+    cover: "/works/multiverse/multiverse-24.jpg",
+    coverPosition: "center 30%",
     photos: [
-      ['/works/neuro/neuro-55.jpg', 'Девушка с розовыми волосами замахивается ракеткой, мяч в воздухе'],
-      ['/works/neuro/neuro-52.jpg', 'Девушка с розовыми волосами в кепке с ракеткой у сетки в контровом свете'],
-      ['/works/neuro/neuro-53.jpg', 'Девушка с розовыми волосами красит губы на полу ванной комнаты, плёночный кадр'],
-    ],
-  },
-  {
-    type: 'neuro',
-    title: 'Нейрофотосессия «Белый лев»',
-    category: 'AI · Нейрофотосессия',
-    albumTitle: 'Нейрофотосессия «Белый лев»',
-    cover: '/works/neuro/neuro-56.jpg',
-    coverPosition: 'center 30%',
-    photos: [
-      ['/works/neuro/neuro-56.jpg', 'Девушка в белом пальто прислонилась к белому льву ночью'],
-      ['/works/neuro/neuro-54.jpg', 'Портрет девушки, лицо наполовину скрыто теннисной ракеткой'],
-    ],
-  },
-  {
-    type: 'filmprep',
-    filter: 'film',
-    title: 'Подготовка к нейрофильму №1',
-    category: 'Кадры для AI-фильма',
-    albumTitle: 'Подготовка к кинематографическому нейрофильму №1',
-    cover: '/works/film-prep/film-prep-05.jpg',
-    coverPosition: 'center 40%',
-    photos: [
-      ['/works/film-prep/film-prep-05.jpg', 'Мужчина в белой рубашке целится в дымной кухне, кинокадр'],
-      ['/works/film-prep/film-prep-01.jpg', 'Девушка в чёрном платье целится из пистолета в коридоре'],
-      ['/works/film-prep/film-prep-03.jpg', 'Девушка в чёрном платье с широким ремнём целится у окна'],
-      ['/works/film-prep/film-prep-02.jpg', 'Девушка в кожаной куртке целится в полутёмной комнате'],
-      ['/works/film-prep/film-prep-04.jpg', 'Девушка в металлическом топе целится у входа ночью'],
-    ],
-  },
-  {
-    type: 'filmprep',
-    filter: 'film',
-    title: 'Подготовка к нейрофильму №2',
-    category: 'Кадры для AI-фильма',
-    albumTitle: 'Подготовка к нейрофильму №2',
-    cover: '/works/film-prep/film-prep-18.jpg',
-    coverPosition: 'center 30%',
-    photos: [
-      ['/works/film-prep/film-prep-18.jpg', 'Блондинка в очках и юбке-карандаш на заводской площадке в сумерках'],
-      ['/works/film-prep/film-prep-16.jpg', 'Блондинка в очках в профиль, ночной кинокадр'],
-      ['/works/film-prep/film-prep-17.jpg', 'Блондинка в очках и чёрной куртке смотрит вверх, ночь'],
-      ['/works/film-prep/film-prep-19.jpg', 'Блондинка в очках у перил на фоне резервуара с водой'],
-    ],
-  },
-  {
-    type: 'filmprep',
-    filter: 'film',
-    title: 'Подготовка к клипу',
-    category: 'Кадры для AI-клипа',
-    albumTitle: 'Подготовка к нейроклипу',
-    cover: '/works/film-prep/film-prep-06.jpg',
-    coverPosition: 'center 55%',
-    photos: [
-      ['/works/film-prep/film-prep-06.jpg', 'Пара в белой лодке среди лебедей в затопленном лесу'],
-      ['/works/film-prep/film-prep-11.jpg', 'Мужчина гребёт в лодке среди лебедей и высоких деревьев'],
-      ['/works/film-prep/film-prep-07.jpg', 'Девушка в белом платье с чемоданами у ретро-машины, вид с балкона'],
-      ['/works/film-prep/film-prep-08.jpg', 'Блондинка в сером платье идёт под дождём по деревянному мосту'],
-      ['/works/film-prep/film-prep-12.jpg', 'Девушка в красном купальнике бежит к волнам среди чаек'],
-      ['/works/film-prep/film-prep-13.jpg', 'Блондинка в коричневом пальто на ночной улице'],
-      ['/works/film-prep/film-prep-14.jpg', 'Блондинка в красном платье на колесе обозрения ночью'],
-      ['/works/film-prep/film-prep-15.jpg', 'Мужчина в кепке и куртке стоит посреди ночной улицы'],
-      ['/works/film-prep/film-prep-09.jpg', 'Пожилая дама с локонами в кресле у окна'],
-      ['/works/film-prep/film-prep-10.jpg', 'Седой мужчина читает книгу в кресле в старинной гостиной'],
-    ],
-  },
-  {
-    type: 'prep',
-    title: 'Подготовка к нейровидео',
-    category: 'AI-генерации',
-    albumTitle: 'Подготовка к нейровидео',
-    cover: '/works/prep/prep-03.jpg',
-    coverPosition: 'center 30%',
-    photos: [
-      ['/works/prep/prep-03.jpg', 'Мужчина с четырёх ракурсов: анфас, вполоборота, профиль, взгляд вниз'],
-      ['/works/prep/prep-01.jpg', 'Портрет улыбающегося мужчины на светлом фоне'],
-      ['/works/prep/prep-02.jpg', 'Портрет улыбающейся девушки-блондинки на светлом фоне'],
-      ['/works/prep/prep-07.jpg', 'Портрет девушки с розовыми волосами на светлом фоне'],
-      ['/works/prep/prep-09.jpg', 'Девушка с восьми ракурсов: портреты и в полный рост в чёрном образе'],
-      ['/works/prep/prep-10.jpg', 'Девушка без макияжа с трёх ракурсов: анфас, 3/4, профиль'],
-      ['/works/prep/prep-04.jpg', 'Девочка с пяти ракурсов: портрет, в полный рост, профиль, 3/4, вид сбоку'],
-      ['/works/prep/prep-06.jpg', 'Портрет девочки в бежевой рубашке'],
-      ['/works/prep/prep-05.jpg', 'Профиль девочки в бежевой рубашке'],
-      ['/works/prep/prep-08.jpg', 'Девочка в бежевой рубашке в полный рост'],
-    ],
-  },
-  {
-    type: 'multiverse',
-    title: 'Мультивселенная №1',
-    category: 'AI · Мультивселенная',
-    albumTitle: 'Мультивселенная №1',
-    cover: '/works/multiverse/multiverse-02.jpg',
-    coverPosition: 'center 35%',
-    photos: [
-      ['/works/multiverse/multiverse-02.jpg', 'Пара с собакой убегает от лесных чудищ, мультяшный стиль'],
-      ['/works/multiverse/multiverse-11.jpg', 'Пара с собакой в готическом особняке'],
-      ['/works/multiverse/multiverse-13.jpg', 'Пара гуляет по тропической улице, собака в образе инопланетного зверька'],
-      ['/works/multiverse/multiverse-10.jpg', 'Пара с собакой готовит на кухне, стиль компьютерной игры'],
-      ['/works/multiverse/multiverse-12.jpg', 'Пара в школьной форме волшебников с собакой на руках'],
-      ['/works/multiverse/multiverse-01.jpg', 'Пара и собака в образе мультяшных машин на дороге в пустыне'],
-      ['/works/multiverse/multiverse-03.jpg', 'Пара с собакой читает книгу на волшебной поляне'],
-      ['/works/multiverse/multiverse-04.jpg', 'Пара с собакой в баре, жёлтый мультяшный стиль'],
-    ],
-  },
-  {
-    type: 'multiverse',
-    title: 'Мультивселенная №2',
-    category: 'AI · Мультивселенная',
-    albumTitle: 'Мультивселенная №2',
-    cover: '/works/multiverse/multiverse-07.jpg',
-    coverPosition: 'center 30%',
-    photos: [
-      ['/works/multiverse/multiverse-09.jpg', 'Пара в походной одежде убегает от лесных чудищ'],
-      ['/works/multiverse/multiverse-05.jpg', 'Пара читает книгу на сказочной поляне с радугой'],
-      ['/works/multiverse/multiverse-06.jpg', 'Пара в заснеженном мультяшном городке'],
-      ['/works/multiverse/multiverse-07.jpg', 'Пара синих сказочных человечков гуляет по цветочной тропинке'],
-      ['/works/multiverse/multiverse-14.jpg', 'Пара в образе фиолетовых монстров на фабрике дверей'],
-      ['/works/multiverse/multiverse-15.jpg', 'Пара целуется в бальном зале замка среди монстров'],
-      ['/works/multiverse/multiverse-08.jpg', 'Принц примеряет хрустальную туфельку во дворце'],
-    ],
-  },
-  {
-    type: 'multiverse',
-    title: 'Мультивселенная №3',
-    category: 'AI · Мультивселенная',
-    albumTitle: 'Мультивселенная №3',
-    cover: '/works/multiverse/multiverse-19.jpg',
-    coverPosition: 'center 30%',
-    photos: [
-      ['/works/multiverse/multiverse-19.jpg', 'Пара в образе русалки и парня в очках на закате у замка'],
-      ['/works/multiverse/multiverse-16.jpg', 'Пара в образе кукол в розовом кукольном доме'],
-      ['/works/multiverse/multiverse-18.jpg', 'Пара в образе красавицы и чудовища в бальном зале'],
-      ['/works/multiverse/multiverse-17.jpg', 'Пара в образе розового и синего пришельцев, мультяшный стиль'],
-      ['/works/multiverse/multiverse-20.jpg', 'Пара в образе монстров на свидании в суши-баре'],
-    ],
-  },
-  {
-    type: 'multiverse',
-    title: 'Мультивселенная №4',
-    category: 'AI · Мультивселенная',
-    albumTitle: 'Мультивселенная №4',
-    cover: '/works/multiverse/multiverse-24.jpg',
-    coverPosition: 'center 30%',
-    photos: [
-      ['/works/multiverse/multiverse-24.jpg', 'Пара с тату и пирсингом в образе миньонов с энергетиком'],
-      ['/works/multiverse/multiverse-23.jpg', 'Пара в ретро-образах у фургона возле дома с привидениями'],
-      ['/works/multiverse/multiverse-22.jpg', 'Пара с тату и пирсингом в стиле мультсериала на фоне снежного городка'],
-      ['/works/multiverse/multiverse-25.jpg', 'Пара в шапках с ушками читает книгу на волшебной поляне'],
-      ['/works/multiverse/multiverse-21.jpg', 'Пара в образе мультяшных машин с цепью и тату на дороге в пустыне'],
-    ],
-  },
+      [
+        "/works/multiverse/multiverse-24.jpg",
+        "Пара с тату и пирсингом в образе миньонов с энергетиком"
+      ],
+      [
+        "/works/multiverse/multiverse-23.jpg",
+        "Пара в ретро-образах у фургона возле дома с привидениями"
+      ],
+      [
+        "/works/multiverse/multiverse-22.jpg",
+        "Пара с тату и пирсингом в стиле мультсериала на фоне снежного городка"
+      ],
+      [
+        "/works/multiverse/multiverse-25.jpg",
+        "Пара в шапках с ушками читает книгу на волшебной поляне"
+      ],
+      [
+        "/works/multiverse/multiverse-21.jpg",
+        "Пара в образе мультяшных машин с цепью и тату на дороге в пустыне"
+      ]
+    ]
+  }
 ];
 
 // =====================================================================
