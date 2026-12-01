@@ -140,6 +140,20 @@ const WORKS = [
     ],
   },
   {
+    type: 'brand',
+    title: 'Бренд одежды',
+    category: 'Для брендов',
+    albumTitle: 'Фотосессия для бренда одежды',
+    cover: '/works/brand-clothing/brand-03.jpg',
+    coverPosition: 'center 25%',
+    photos: [
+      ['/works/brand-clothing/brand-03.jpg', 'Модель в полосатом льняном костюме в белой арке на фоне моря'],
+      ['/works/brand-clothing/brand-04.jpg', 'Модель в полосатой рубашке на белой террасе у моря'],
+      ['/works/brand-clothing/brand-01.jpg', 'Модель в полосатом костюме идёт по камням мимо старых лодок'],
+      ['/works/brand-clothing/brand-02.jpg', 'Модель в полосатом костюме у лодок на каменистом берегу'],
+    ],
+  },
+  {
     type: 'model',
     title: 'Модель',
     category: 'AI-модель',
