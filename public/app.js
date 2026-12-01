@@ -53,6 +53,20 @@ const WORKS = [
     instagram: 'https://www.instagram.com/reel/DdUmnLasJSD/',
   },
   {
+    type: 'multiverse',
+    title: 'Мультивселенная',
+    category: 'AI · Мультивселенная',
+    albumTitle: 'Мультивселенная',
+    cover: '/works/multiverse/multiverse-02.jpg',
+    coverPosition: 'center 35%',
+    photos: [
+      ['/works/multiverse/multiverse-02.jpg', 'Пара с собакой убегает от лесных чудищ, мультяшный стиль'],
+      ['/works/multiverse/multiverse-01.jpg', 'Пара и собака в образе мультяшных машин на дороге в пустыне'],
+      ['/works/multiverse/multiverse-03.jpg', 'Пара с собакой читает книгу на волшебной поляне'],
+      ['/works/multiverse/multiverse-04.jpg', 'Пара с собакой в баре, жёлтый мультяшный стиль'],
+    ],
+  },
+  {
     type: 'photo',
     title: 'Анастасия',
     category: 'Фотосессия',
@@ -204,7 +218,7 @@ function renderPhoto() {
 function openAlbum(work, start) {
   current = work;
   index = start;
-  titleEl.textContent = 'Фотосессия «' + work.title + '»';
+  titleEl.textContent = work.albumTitle || 'Фотосессия «' + work.title + '»';
   prevBtn.hidden = nextBtn.hidden = work.photos.length < 2;
   renderPhoto();
   show();

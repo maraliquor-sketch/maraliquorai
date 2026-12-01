@@ -20,3 +20,7 @@
 - То же видео в Instagram: https://www.instagram.com/reel/DdUmnLasJSD/
 - ID для встраивания: Z5zKXZOUIFE
 - Тип / название / для кого: (ждём описание)
+
+## 6. Мультивселенная
+- Тип: AI, категория «Мультивселенная»
+- Папка: public/works/multiverse/ (4 картинки)
