@@ -68,6 +68,19 @@ const WORKS = [
     ],
   },
   {
+    type: 'prep',
+    title: 'Подготовка к нейровидео',
+    category: 'AI-генерации',
+    albumTitle: 'Подготовка к нейровидео',
+    cover: '/works/prep/prep-03.jpg',
+    coverPosition: 'center 30%',
+    photos: [
+      ['/works/prep/prep-03.jpg', 'Мужчина с четырёх ракурсов: анфас, вполоборота, профиль, взгляд вниз'],
+      ['/works/prep/prep-01.jpg', 'Портрет улыбающегося мужчины на светлом фоне'],
+      ['/works/prep/prep-02.jpg', 'Портрет улыбающейся девушки-блондинки на светлом фоне'],
+    ],
+  },
+  {
     type: 'multiverse',
     title: 'Мультивселенная №1',
     category: 'AI · Мультивселенная',
