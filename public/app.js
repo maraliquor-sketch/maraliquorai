@@ -122,18 +122,6 @@ const WORKS = [
   },
   {
     type: 'neuro',
-    title: 'Нейрофотосессия №3',
-    category: 'AI · Нейрофотосессия',
-    albumTitle: 'Нейрофотосессия №3',
-    cover: '/works/neuro/neuro-10.jpg',
-    coverPosition: 'center 25%',
-    photos: [
-      ['/works/neuro/neuro-10.jpg', 'Девушка в очках и чёрной юбке на индустриальной площадке вечером'],
-      ['/works/neuro/neuro-11.jpg', 'Девушка в очках у перил на фоне бетонных резервуаров'],
-    ],
-  },
-  {
-    type: 'neuro',
     title: 'Нейрофотосессия №4',
     category: 'AI · Нейрофотосессия',
     albumTitle: 'Нейрофотосессия №4',
@@ -235,9 +223,9 @@ const WORKS = [
   {
     type: 'filmprep',
     filter: 'film',
-    title: 'Подготовка к нейрофильму',
+    title: 'Подготовка к нейрофильму №1',
     category: 'Кадры для AI-фильма',
-    albumTitle: 'Подготовка к кинематографическому нейрофильму',
+    albumTitle: 'Подготовка к кинематографическому нейрофильму №1',
     cover: '/works/film-prep/film-prep-05.jpg',
     coverPosition: 'center 40%',
     photos: [
@@ -246,9 +234,20 @@ const WORKS = [
       ['/works/film-prep/film-prep-03.jpg', 'Девушка в чёрном платье с широким ремнём целится у окна'],
       ['/works/film-prep/film-prep-02.jpg', 'Девушка в кожаной куртке целится в полутёмной комнате'],
       ['/works/film-prep/film-prep-04.jpg', 'Девушка в металлическом топе целится у входа ночью'],
+    ],
+  },
+  {
+    type: 'filmprep',
+    filter: 'film',
+    title: 'Подготовка к нейрофильму №2',
+    category: 'Кадры для AI-фильма',
+    albumTitle: 'Подготовка к нейрофильму №2',
+    cover: '/works/film-prep/film-prep-18.jpg',
+    coverPosition: 'center 30%',
+    photos: [
+      ['/works/film-prep/film-prep-18.jpg', 'Блондинка в очках и юбке-карандаш на заводской площадке в сумерках'],
       ['/works/film-prep/film-prep-16.jpg', 'Блондинка в очках в профиль, ночной кинокадр'],
       ['/works/film-prep/film-prep-17.jpg', 'Блондинка в очках и чёрной куртке смотрит вверх, ночь'],
-      ['/works/film-prep/film-prep-18.jpg', 'Блондинка в очках и юбке-карандаш на заводской площадке в сумерках'],
       ['/works/film-prep/film-prep-19.jpg', 'Блондинка в очках у перил на фоне резервуара с водой'],
     ],
   },
