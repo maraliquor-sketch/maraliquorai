@@ -141,9 +141,9 @@ const WORKS = [
   },
   {
     type: 'neuro',
-    title: 'Нейрофотосессия №6',
-    category: 'AI · Нейрофотосессия',
-    albumTitle: 'Нейрофотосессия №6',
+    title: 'В ожидании №1',
+    category: 'AI · Беременность',
+    albumTitle: 'В ожидании №1 — нейрофотосессия для беременных',
     cover: '/works/neuro/neuro-27.jpg',
     coverPosition: 'center 25%',
     photos: [
@@ -152,6 +152,31 @@ const WORKS = [
       ['/works/neuro/neuro-25.jpg', 'Беременная девушка в кроп-топе и юбке в высокой траве'],
       ['/works/neuro/neuro-23.jpg', 'Беременная девушка в кремовом костюме идёт по полю'],
       ['/works/neuro/neuro-24.jpg', 'Девушка в кремовом платье кружится в поле, волосы на ветру'],
+    ],
+  },
+  {
+    type: 'neuro',
+    title: 'В ожидании №2',
+    category: 'AI · Беременность',
+    albumTitle: 'В ожидании №2 — нейрофотосессия для беременных',
+    cover: '/works/neuro/neuro-35.jpg',
+    coverPosition: 'center 25%',
+    photos: [
+      ['/works/neuro/neuro-35.jpg', 'Чёрно-белый кадр: беременная блондинка в джинсах с поднятой рукой в поле'],
+      ['/works/neuro/neuro-33.jpg', 'Чёрно-белый кадр: беременная блондинка в кружевном платье, платке и очках'],
+      ['/works/neuro/neuro-34.jpg', 'Чёрно-белый кадр: беременная блондинка в высокой траве на фоне облаков'],
+    ],
+  },
+  {
+    type: 'neuro',
+    title: 'В ожидании №3',
+    category: 'AI · Беременность',
+    albumTitle: 'В ожидании №3 — нейрофотосессия для беременных',
+    cover: '/works/neuro/neuro-36.jpg',
+    coverPosition: 'center 25%',
+    photos: [
+      ['/works/neuro/neuro-36.jpg', 'Беременная шатенка в бежевом платье оглядывается в поле на закате'],
+      ['/works/neuro/neuro-37.jpg', 'Беременная шатенка в профиль идёт по полю, волосы на ветру'],
     ],
   },
   {
