@@ -211,9 +211,9 @@ const WORKS = [
   {
     type: 'filmprep',
     filter: 'film',
-    title: 'Подготовка к нейрофильму',
+    title: 'Подготовка к нейрофильму №1',
     category: 'Кадры для AI-фильма',
-    albumTitle: 'Подготовка к кинематографическому нейрофильму',
+    albumTitle: 'Подготовка к кинематографическому нейрофильму №1',
     cover: '/works/film-prep/film-prep-05.jpg',
     coverPosition: 'center 40%',
     photos: [
@@ -222,6 +222,22 @@ const WORKS = [
       ['/works/film-prep/film-prep-03.jpg', 'Девушка в чёрном платье с широким ремнём целится у окна'],
       ['/works/film-prep/film-prep-02.jpg', 'Девушка в кожаной куртке целится в полутёмной комнате'],
       ['/works/film-prep/film-prep-04.jpg', 'Девушка в металлическом топе целится у входа ночью'],
+    ],
+  },
+  {
+    type: 'filmprep',
+    filter: 'film',
+    title: 'Подготовка к нейрофильму №2',
+    category: 'Кадры для AI-фильма',
+    albumTitle: 'Подготовка к кинематографическому нейрофильму №2',
+    cover: '/works/film-prep/film-prep-06.jpg',
+    coverPosition: 'center 55%',
+    photos: [
+      ['/works/film-prep/film-prep-06.jpg', 'Пара в белой лодке среди лебедей в затопленном лесу'],
+      ['/works/film-prep/film-prep-07.jpg', 'Девушка в белом платье с чемоданами у ретро-машины, вид с балкона'],
+      ['/works/film-prep/film-prep-08.jpg', 'Блондинка в сером платье идёт под дождём по деревянному мосту'],
+      ['/works/film-prep/film-prep-09.jpg', 'Пожилая дама с локонами в кресле у окна'],
+      ['/works/film-prep/film-prep-10.jpg', 'Седой мужчина читает книгу в кресле в старинной гостиной'],
     ],
   },
   {
