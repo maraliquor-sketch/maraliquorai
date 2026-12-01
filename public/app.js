@@ -140,6 +140,21 @@ const WORKS = [
     ],
   },
   {
+    type: 'model',
+    title: 'Модель',
+    category: 'AI-модель',
+    albumTitle: 'Модель',
+    cover: '/works/model/model-05.jpg',
+    coverPosition: 'center 30%',
+    photos: [
+      ['/works/model/model-05.jpg', 'Модель рядом с белой лошадью на фоне голубого неба'],
+      ['/works/model/model-01.jpg', 'Модель в белой футболке у белой лошади на пляже'],
+      ['/works/model/model-02.jpg', 'Профиль модели рядом с мордой лошади'],
+      ['/works/model/model-03.jpg', 'Белая лошадь у моря, на переднем плане волосы модели'],
+      ['/works/model/model-04.jpg', 'Модель и лошадь со спины смотрят на море'],
+    ],
+  },
+  {
     type: 'prep',
     title: 'Подготовка к нейровидео',
     category: 'AI-генерации',
