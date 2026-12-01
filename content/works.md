@@ -1,8 +1,7 @@
 # Работы для сайта
 
-## 1. Instagram Reels
-- Ссылка: https://www.instagram.com/reel/DdUmnLasJSD/
-- Тип / название / для кого: (ждём описание)
+## 1. (объединено с №5: то же видео, что на YouTube)
+- Instagram: https://www.instagram.com/reel/DdUmnLasJSD/
 
 ## 2. Фотосессия «Лиза»
 - Тип: фото
@@ -16,7 +15,8 @@
 - Тип: фото
 - Папка: content/works/anastasia/ (4 фото)
 
-## 5. YouTube
+## 5. AI-фильм (YouTube)
 - Ссылка: https://youtu.be/Z5zKXZOUIFE
+- То же видео в Instagram: https://www.instagram.com/reel/DdUmnLasJSD/
 - ID для встраивания: Z5zKXZOUIFE
 - Тип / название / для кого: (ждём описание)
