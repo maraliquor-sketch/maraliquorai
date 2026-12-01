@@ -321,6 +321,21 @@ const WORKS = [
     ],
   },
   {
+    type: 'multiverse',
+    title: 'Мультивселенная №3',
+    category: 'AI · Мультивселенная',
+    albumTitle: 'Мультивселенная №3',
+    cover: '/works/multiverse/multiverse-19.jpg',
+    coverPosition: 'center 30%',
+    photos: [
+      ['/works/multiverse/multiverse-19.jpg', 'Пара в образе русалки и парня в очках на закате у замка'],
+      ['/works/multiverse/multiverse-16.jpg', 'Пара в образе кукол в розовом кукольном доме'],
+      ['/works/multiverse/multiverse-18.jpg', 'Пара в образе красавицы и чудовища в бальном зале'],
+      ['/works/multiverse/multiverse-17.jpg', 'Пара в образе розового и синего пришельцев, мультяшный стиль'],
+      ['/works/multiverse/multiverse-20.jpg', 'Пара в образе монстров на свидании в суши-баре'],
+    ],
+  },
+  {
     type: 'photo',
     title: 'Анастасия',
     category: 'Фотосессия',
