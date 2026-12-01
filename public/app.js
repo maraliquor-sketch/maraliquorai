@@ -368,6 +368,21 @@ const WORKS = [
     ],
   },
   {
+    type: 'multiverse',
+    title: 'Мультивселенная №4',
+    category: 'AI · Мультивселенная',
+    albumTitle: 'Мультивселенная №4',
+    cover: '/works/multiverse/multiverse-24.jpg',
+    coverPosition: 'center 30%',
+    photos: [
+      ['/works/multiverse/multiverse-24.jpg', 'Пара с тату и пирсингом в образе миньонов с энергетиком'],
+      ['/works/multiverse/multiverse-23.jpg', 'Пара в ретро-образах у фургона возле дома с привидениями'],
+      ['/works/multiverse/multiverse-22.jpg', 'Пара с тату и пирсингом в стиле мультсериала на фоне снежного городка'],
+      ['/works/multiverse/multiverse-25.jpg', 'Пара в шапках с ушками читает книгу на волшебной поляне'],
+      ['/works/multiverse/multiverse-21.jpg', 'Пара в образе мультяшных машин с цепью и тату на дороге в пустыне'],
+    ],
+  },
+  {
     type: 'photo',
     title: 'Анастасия',
     category: 'Фотосессия',
