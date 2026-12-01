@@ -553,9 +553,9 @@ const WORKS = [
   },
   {
     type: "multiverse",
-    title: "Мультивселенная №1",
+    title: "Мультивселенная",
     category: "AI · Мультивселенная",
-    albumTitle: "Мультивселенная №1",
+    albumTitle: "Мультивселенная",
     cover: "/works/multiverse/multiverse-02.jpg",
     coverPosition: "center 35%",
     photos: [
@@ -590,17 +590,7 @@ const WORKS = [
       [
         "/works/multiverse/multiverse-04.jpg",
         "Пара с собакой в баре, жёлтый мультяшный стиль"
-      ]
-    ]
-  },
-  {
-    type: "multiverse",
-    title: "Мультивселенная №2",
-    category: "AI · Мультивселенная",
-    albumTitle: "Мультивселенная №2",
-    cover: "/works/multiverse/multiverse-07.jpg",
-    coverPosition: "center 30%",
-    photos: [
+      ],
       [
         "/works/multiverse/multiverse-09.jpg",
         "Пара в походной одежде убегает от лесных чудищ"
@@ -628,17 +618,7 @@ const WORKS = [
       [
         "/works/multiverse/multiverse-08.jpg",
         "Принц примеряет хрустальную туфельку во дворце"
-      ]
-    ]
-  },
-  {
-    type: "multiverse",
-    title: "Мультивселенная №3",
-    category: "AI · Мультивселенная",
-    albumTitle: "Мультивселенная №3",
-    cover: "/works/multiverse/multiverse-19.jpg",
-    coverPosition: "center 30%",
-    photos: [
+      ],
       [
         "/works/multiverse/multiverse-19.jpg",
         "Пара в образе русалки и парня в очках на закате у замка"
@@ -658,17 +638,7 @@ const WORKS = [
       [
         "/works/multiverse/multiverse-20.jpg",
         "Пара в образе монстров на свидании в суши-баре"
-      ]
-    ]
-  },
-  {
-    type: "multiverse",
-    title: "Мультивселенная №4",
-    category: "AI · Мультивселенная",
-    albumTitle: "Мультивселенная №4",
-    cover: "/works/multiverse/multiverse-24.jpg",
-    coverPosition: "center 30%",
-    photos: [
+      ],
       [
         "/works/multiverse/multiverse-24.jpg",
         "Пара с тату и пирсингом в образе миньонов с энергетиком"
