@@ -211,9 +211,9 @@ const WORKS = [
   {
     type: 'filmprep',
     filter: 'film',
-    title: 'Подготовка к нейрофильму №1',
+    title: 'Подготовка к нейрофильму',
     category: 'Кадры для AI-фильма',
-    albumTitle: 'Подготовка к кинематографическому нейрофильму №1',
+    albumTitle: 'Подготовка к кинематографическому нейрофильму',
     cover: '/works/film-prep/film-prep-05.jpg',
     coverPosition: 'center 40%',
     photos: [
@@ -227,9 +227,9 @@ const WORKS = [
   {
     type: 'filmprep',
     filter: 'film',
-    title: 'Подготовка к нейрофильму №2',
-    category: 'Кадры для AI-фильма',
-    albumTitle: 'Подготовка к кинематографическому нейрофильму №2',
+    title: 'Подготовка к клипу',
+    category: 'Кадры для AI-клипа',
+    albumTitle: 'Подготовка к нейроклипу',
     cover: '/works/film-prep/film-prep-06.jpg',
     coverPosition: 'center 55%',
     photos: [
