@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinematic AI &amp; Photo — портфолио нейрокреатора</title>
+<meta name="description" content="Нейрокреатор и фотограф. Реалистичные AI-фильмы и киношные фотосессии для звёзд и брендов.">
+<meta property="og:title" content="Cinematic AI & Photo">
+<meta property="og:description" content="Реалистичные AI-фильмы и киношные кадры, которые хочется пересматривать.">
+<meta property="og:image" content="/works/lilya/lilya-09.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="hero__word" aria-hidden="true">CINEMA</div>
+
+  <nav class="nav" aria-label="Основное меню">
+    <div class="nav__group">
+      <a href="#works">Работы</a>
+      <a href="#about">Обо мне</a>
+      <a href="#services">Услуги</a>
+    </div>
+    <div class="nav__group">
+      <a href="#contact">Контакты</a>
+      <span class="nav__brand" data-site-name></span>
+    </div>
+  </nav>
+
+  <div class="hero__body">
+    <div class="hero__intro">
+      <h1 class="display">
+        <span class="muted">Cinematic</span>
+        <span>AI &amp; photo</span>
+      </h1>
+      <p class="hero__lead">Нейрокреатор и фотограф. Реалистичные AI-фильмы и киношные кадры, которые хочется пересматривать</p>
+      <a class="pill pill--light" href="#works">Смотреть работы <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <ol class="hero__list">
+      <li><span>01 /</span> AI-фильмы</li>
+      <li><span>02 /</span> Фотография</li>
+      <li><span>03 /</span> Для звёзд</li>
+      <li><span>04 /</span> Для брендов</li>
+      <li><a href="#contact"><span>05 /</span> Давайте создадим →</a></li>
+    </ol>
+  </div>
+</header>
+
+<main>
+  <section class="section" id="works">
+    <div class="section__head">
+      <div>
+        <span class="eyebrow">Избранное</span>
+        <h2 class="h2">Мои работы</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Фильтр работ">
+        <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">Все</button>
+        <button type="button" class="chip" data-filter="film" aria-pressed="false">AI-фильмы</button>
+        <button type="button" class="chip" data-filter="photo" aria-pressed="false">Фото</button>
+      </div>
+    </div>
+    <div class="works" id="works-grid"></div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="section about__inner">
+      <div>
+        <span class="eyebrow">Обо мне</span>
+        <h2 class="h2">Художественный взгляд на&nbsp;AI</h2>
+      </div>
+      <div class="about__text">
+        <p>Я нейрокреатор и фотограф. Смотрю на искусственный интеллект и фотографию глазами художника: каждый кадр должен быть живым, с движением и настроением кино.</p>
+        <p>В AI делаю реалистичные фильмы, которые хочется пересматривать. В фото люблю киношную эстетику и движение. Работаю со звёздами и брендами и подбираю для каждого свой формат.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div>
+      <span class="eyebrow">Что я делаю</span>
+      <h2 class="h2">Услуги</h2>
+    </div>
+    <ol class="services">
+      <li><span class="services__name"><span>01 /</span> AI-фильмы и ролики</span><span class="services__note">Реалистичное кино, созданное нейросетями</span></li>
+      <li><span class="services__name"><span>02 /</span> Фотосъёмка</span><span class="services__note">Киношные кадры в движении</span></li>
+      <li><span class="services__name"><span>03 /</span> Проекты для звёзд</span><span class="services__note">Фото и AI-контент под ваш образ</span></li>
+      <li><span class="services__name"><span>04 /</span> Проекты для брендов</span><span class="services__note">Съёмки и AI-ролики для рекламы</span></li>
+    </ol>
+  </section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="section footer__inner">
+    <div class="footer__top">
+      <h2 class="display display--xl">
+        <span class="muted">Давайте</span>
+        <span>снимем кино</span>
+      </h2>
+      <a class="pill pill--light" id="contact-cta" href="#contact" hidden>Написать мне <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__links" id="contact-links"></div>
+      <span>© <span id="year"></span> <span data-site-name></span></span>
+    </div>
+  </div>
+</footer>
+
+<!-- Album / video viewer -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="viewer-title" hidden>
+  <div class="viewer__bar">
+    <h3 id="viewer-title"></h3>
+    <span class="viewer__count" id="viewer-count"></span>
+    <button type="button" class="viewer__close" id="viewer-close" aria-label="Закрыть">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="viewer__stage" id="viewer-stage"></div>
+  <button type="button" class="viewer__nav viewer__nav--prev" id="viewer-prev" aria-label="Предыдущее фото">
+    <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <button type="button" class="viewer__nav viewer__nav--next" id="viewer-next" aria-label="Следующее фото">
+    <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>

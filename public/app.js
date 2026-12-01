@@ -1,0 +1,255 @@
+// =====================================================================
+//  НАСТРОЙКИ САЙТА — всё, что меняется, собрано здесь.
+// =====================================================================
+
+// Имя или псевдоним (показывается в меню и внизу). Пусто — не показывается.
+const SITE_NAME = '';
+
+// Контакты. Пустые не показываются.
+const CONTACTS = {
+  telegram: '',   // например 'https://t.me/username'
+  instagram: '',  // например 'https://instagram.com/username'
+  email: '',      // например 'name@mail.ru'
+};
+
+// Работы. Порядок здесь = порядок на сайте.
+const WORKS = [
+  {
+    type: 'photo',
+    title: 'Лиза',
+    category: 'Фотосессия',
+    cover: '/works/liza/liza-02.jpg',
+    coverPosition: 'center 30%',
+    photos: [
+      ['/works/liza/liza-02.jpg', 'Лиза, чёрно-белый портрет на улице'],
+      ['/works/liza/liza-01.jpg', 'Лиза в коричневом платье, вечерний кадр'],
+      ['/works/liza/liza-03.jpg', 'Лиза в кожаном тренче на мощёной улице'],
+    ],
+  },
+  {
+    type: 'photo',
+    title: 'Лиля',
+    category: 'Фотосессия',
+    cover: '/works/lilya/lilya-09.jpg',
+    coverPosition: 'center 35%',
+    photos: [
+      ['/works/lilya/lilya-01.jpg', 'Лиля в красном платье у старой двери'],
+      ['/works/lilya/lilya-02.jpg', 'Лиля в белом платье вечером'],
+      ['/works/lilya/lilya-03.jpg', 'Лиля в белом платье и тёмных очках на улице'],
+      ['/works/lilya/lilya-04.jpg', 'Лиля в красном платье сидит у двери'],
+      ['/works/lilya/lilya-05.jpg', 'Лиля в красном платье с открытой спиной'],
+      ['/works/lilya/lilya-06.jpg', 'Лиля в красном платье у стены с плющом'],
+      ['/works/lilya/lilya-07.jpg', 'Лиля в красном платье на деревянном настиле'],
+      ['/works/lilya/lilya-08.jpg', 'Лиля оглядывается через плечо у фонаря'],
+      ['/works/lilya/lilya-09.jpg', 'Лиля в профиль в зелёной оранжерее'],
+      ['/works/lilya/lilya-10.jpg', 'Лиля в красном платье на фоне красного здания'],
+    ],
+  },
+  {
+    type: 'film',
+    title: 'AI-фильм',           // TODO: настоящее название
+    category: 'AI-фильм',
+    youtube: 'Z5zKXZOUIFE',
+    instagram: 'https://www.instagram.com/reel/DdUmnLasJSD/',
+  },
+  {
+    type: 'photo',
+    title: 'Анастасия',
+    category: 'Фотосессия',
+    cover: '/works/anastasia/anastasia-01.jpg',
+    coverPosition: 'center 30%',
+    photos: [
+      ['/works/anastasia/anastasia-01.jpg', 'Анастасия в тёмных очках на карусели'],
+      ['/works/anastasia/anastasia-02.jpg', 'Анастасия у ограды карусели'],
+      ['/works/anastasia/anastasia-03.jpg', 'Анастасия улыбается на ступенях в лучах солнца'],
+      ['/works/anastasia/anastasia-04.jpg', 'Анастасия сидит на ступенях в высоких сапогах'],
+    ],
+  },
+];
+
+// =====================================================================
+//  Дальше — код сайта. Менять не нужно.
+// =====================================================================
+
+const PLAY_ICON = '<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>';
+
+function el(tag, attrs = {}, children = []) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === 'class') node.className = v;
+    else if (k === 'text') node.textContent = v;
+    else if (k === 'html') node.innerHTML = v;
+    else if (k.startsWith('on')) node.addEventListener(k.slice(2), v);
+    else node.setAttribute(k, v);
+  }
+  for (const c of [].concat(children)) if (c) node.append(c);
+  return node;
+}
+
+function photoCount(n) {
+  return `${n} фото`;
+}
+
+// ---------- Site name & contacts ----------
+document.querySelectorAll('[data-site-name]').forEach((n) => { n.textContent = SITE_NAME; });
+document.getElementById('year').textContent = new Date().getFullYear();
+
+(function renderContacts() {
+  const box = document.getElementById('contact-links');
+  const links = [];
+  if (CONTACTS.telegram) links.push(['Telegram', CONTACTS.telegram]);
+  if (CONTACTS.instagram) links.push(['Instagram', CONTACTS.instagram]);
+  if (CONTACTS.email) links.push([CONTACTS.email, 'mailto:' + CONTACTS.email]);
+  for (const [label, href] of links) {
+    box.append(el('a', { href, target: href.startsWith('mailto:') ? '_self' : '_blank', rel: 'noopener', text: label }));
+  }
+  const cta = document.getElementById('contact-cta');
+  if (links.length) {
+    cta.href = links[0][1];
+    if (!links[0][1].startsWith('mailto:')) { cta.target = '_blank'; cta.rel = 'noopener'; }
+    cta.hidden = false;
+  }
+})();
+
+// ---------- Works grid ----------
+const grid = document.getElementById('works-grid');
+
+WORKS.forEach((w, i) => {
+  const media = el('div', { class: 'work__media' });
+  if (w.type === 'film') {
+    const img = el('img', {
+      src: `https://i.ytimg.com/vi/${w.youtube}/maxresdefault.jpg`,
+      alt: '', loading: 'lazy',
+    });
+    img.addEventListener('error', () => {
+      if (!img.dataset.fallback) { img.dataset.fallback = '1'; img.src = `https://i.ytimg.com/vi/${w.youtube}/hqdefault.jpg`; }
+    }, { once: false });
+    if (w.cover) img.src = w.cover;
+    media.append(img, el('span', { class: 'work__play', html: PLAY_ICON }));
+  } else {
+    const img = el('img', { src: w.cover, alt: '', loading: i < 2 ? 'eager' : 'lazy' });
+    if (w.coverPosition) img.style.objectPosition = w.coverPosition;
+    media.append(img, el('span', { class: 'work__badge', text: photoCount(w.photos.length) }));
+  }
+
+  const card = el('button', {
+    type: 'button',
+    class: 'work',
+    'data-type': w.type,
+    'aria-label': (w.type === 'film' ? 'Смотреть: ' : 'Открыть альбом: ') + w.title,
+    onclick: () => (w.type === 'film' ? openVideo(w) : openAlbum(w, 0)),
+  }, [
+    media,
+    el('div', { class: 'work__meta' }, [
+      el('span', { class: 'work__title', text: w.title }),
+      el('span', { class: 'work__cat', text: w.category }),
+    ]),
+  ]);
+  grid.append(card);
+});
+
+// ---------- Filters ----------
+document.querySelectorAll('[data-filter]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const f = btn.dataset.filter;
+    document.querySelectorAll('[data-filter]').forEach((b) => {
+      const on = b === btn;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', String(on));
+    });
+    grid.querySelectorAll('.work').forEach((c) => {
+      c.classList.toggle('is-hidden', f !== 'all' && c.dataset.type !== f);
+    });
+  });
+});
+
+// ---------- Viewer (albums & video) ----------
+const viewer = document.getElementById('viewer');
+const stage = document.getElementById('viewer-stage');
+const titleEl = document.getElementById('viewer-title');
+const countEl = document.getElementById('viewer-count');
+const prevBtn = document.getElementById('viewer-prev');
+const nextBtn = document.getElementById('viewer-next');
+let current = null;
+let index = 0;
+let lastFocus = null;
+
+function show() {
+  lastFocus = document.activeElement;
+  viewer.hidden = false;
+  document.body.style.overflow = 'hidden';
+  document.getElementById('viewer-close').focus();
+}
+
+function close() {
+  viewer.hidden = true;
+  stage.innerHTML = '';
+  document.body.style.overflow = '';
+  current = null;
+  if (lastFocus) lastFocus.focus();
+}
+
+function renderPhoto() {
+  const [src, alt] = current.photos[index];
+  stage.innerHTML = '';
+  stage.append(el('img', { src, alt }));
+  countEl.textContent = `${index + 1} / ${current.photos.length}`;
+  // preload neighbours
+  [index - 1, index + 1].forEach((j) => {
+    const p = current.photos[(j + current.photos.length) % current.photos.length];
+    if (p) new Image().src = p[0];
+  });
+}
+
+function openAlbum(work, start) {
+  current = work;
+  index = start;
+  titleEl.textContent = 'Фотосессия «' + work.title + '»';
+  prevBtn.hidden = nextBtn.hidden = work.photos.length < 2;
+  renderPhoto();
+  show();
+}
+
+function openVideo(work) {
+  current = null;
+  titleEl.textContent = work.title;
+  countEl.textContent = '';
+  prevBtn.hidden = nextBtn.hidden = true;
+  stage.innerHTML = '';
+  const box = el('div', { class: 'viewer__video' });
+  box.append(el('iframe', {
+    src: `https://www.youtube-nocookie.com/embed/${work.youtube}?autoplay=1&rel=0&playsinline=1`,
+    title: work.title,
+    allow: 'autoplay; encrypted-media; picture-in-picture; fullscreen',
+    allowfullscreen: '',
+  }));
+  stage.append(box);
+  show();
+}
+
+function step(d) {
+  if (!current) return;
+  index = (index + d + current.photos.length) % current.photos.length;
+  renderPhoto();
+}
+
+prevBtn.addEventListener('click', () => step(-1));
+nextBtn.addEventListener('click', () => step(1));
+document.getElementById('viewer-close').addEventListener('click', close);
+viewer.addEventListener('click', (e) => { if (e.target === viewer || e.target === stage) close(); });
+document.addEventListener('keydown', (e) => {
+  if (viewer.hidden) return;
+  if (e.key === 'Escape') close();
+  else if (e.key === 'ArrowLeft') step(-1);
+  else if (e.key === 'ArrowRight') step(1);
+});
+
+// swipe on phones
+let touchX = null;
+stage.addEventListener('touchstart', (e) => { touchX = e.touches[0].clientX; }, { passive: true });
+stage.addEventListener('touchend', (e) => {
+  if (touchX === null) return;
+  const dx = e.changedTouches[0].clientX - touchX;
+  if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1);
+  touchX = null;
+});
