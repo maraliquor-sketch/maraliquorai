@@ -82,6 +82,18 @@ const WORKS = [
     ],
   },
   {
+    type: 'neuro',
+    title: 'Нейрофотосессия №3',
+    category: 'AI · Нейрофотосессия',
+    albumTitle: 'Нейрофотосессия №3',
+    cover: '/works/neuro/neuro-10.jpg',
+    coverPosition: 'center 25%',
+    photos: [
+      ['/works/neuro/neuro-10.jpg', 'Девушка в очках и чёрной юбке на индустриальной площадке вечером'],
+      ['/works/neuro/neuro-11.jpg', 'Девушка в очках у перил на фоне бетонных резервуаров'],
+    ],
+  },
+  {
     type: 'prep',
     title: 'Подготовка к нейровидео',
     category: 'AI-генерации',
