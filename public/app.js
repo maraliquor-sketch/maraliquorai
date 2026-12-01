@@ -102,10 +102,10 @@ const WORKS = [
   },
   {
     type: "neuro",
-    title: "Нейрофотосессии",
+    title: "Оксимирон",
     category: "AI · Нейрофотосессия",
-    albumTitle: "Нейрофотосессии",
-    cover: "/works/neuro/neuro-39.jpg",
+    albumTitle: "Оксимирон — нейрофотосессия",
+    cover: "/works/neuro/neuro-30.jpg",
     coverPosition: "center 25%",
     photos: [
       [
@@ -163,7 +163,17 @@ const WORKS = [
       [
         "/works/neuro/neuro-47.jpg",
         "Нейрофотосессия: мужчина с микрофоном под водой в лучах света"
-      ],
+      ]
+    ]
+  },
+  {
+    type: "neuro",
+    title: "Миронова",
+    category: "AI · Нейрофотосессия",
+    albumTitle: "Миронова — нейрофотосессия",
+    cover: "/works/neuro/neuro-39.jpg",
+    coverPosition: "center 25%",
+    photos: [
       [
         "/works/neuro/neuro-39.jpg",
         "Девушка верхом на белой корове, позади люди с фонарями, ночь"
@@ -183,6 +193,28 @@ const WORKS = [
       [
         "/works/neuro/neuro-42.jpg",
         "Девушка в белом халате прислонилась к лежащей белой корове"
+      ]
+    ]
+  },
+  {
+    type: "neuro",
+    title: "Нейрофотосессия",
+    category: "AI · Нейрофотосессия",
+    albumTitle: "Нейрофотосессия",
+    cover: "/works/neuro/neuro-55.jpg",
+    coverPosition: "center 25%",
+    photos: [
+      [
+        "/works/neuro/neuro-55.jpg",
+        "Девушка с розовыми волосами замахивается ракеткой, мяч в воздухе"
+      ],
+      [
+        "/works/neuro/neuro-52.jpg",
+        "Девушка с розовыми волосами в кепке с ракеткой у сетки в контровом свете"
+      ],
+      [
+        "/works/neuro/neuro-53.jpg",
+        "Девушка с розовыми волосами красит губы на полу ванной комнаты, плёночный кадр"
       ],
       [
         "/works/neuro/neuro-02.jpg",
@@ -219,7 +251,17 @@ const WORKS = [
       [
         "/works/neuro/neuro-07.jpg",
         "Девушка с украшениями прикуривает от спички, тёплый свет"
-      ],
+      ]
+    ]
+  },
+  {
+    type: "neuro",
+    title: "Нейрофотосессия «Адам»",
+    category: "AI · Нейрофотосессия",
+    albumTitle: "Нейрофотосессия «Адам»",
+    cover: "/works/neuro/neuro-15.jpg",
+    coverPosition: "center 25%",
+    photos: [
       [
         "/works/neuro/neuro-15.jpg",
         "Нейрофотосессия «Адам»: Мужчина в длинном коричневом пальто на улице в утреннем тумане"
@@ -243,7 +285,17 @@ const WORKS = [
       [
         "/works/neuro/neuro-16.jpg",
         "Нейрофотосессия «Адам»: Баскетболист в красной форме оглядывается на уличной площадке"
-      ],
+      ]
+    ]
+  },
+  {
+    type: "neuro",
+    title: "Юлия Волкова",
+    category: "AI · Нейрофотосессия",
+    albumTitle: "Юлия Волкова — нейрофотосессия",
+    cover: "/works/neuro/neuro-22.jpg",
+    coverPosition: "center 25%",
+    photos: [
       [
         "/works/neuro/neuro-22.jpg",
         "Брюнетка в меховой накидке на барном стуле в тёплом ретро-баре"
@@ -263,19 +315,17 @@ const WORKS = [
       [
         "/works/neuro/neuro-18.jpg",
         "Брюнетка в меховой куртке сидит на бордюре ночью, вспышка"
-      ],
-      [
-        "/works/neuro/neuro-55.jpg",
-        "Девушка с розовыми волосами замахивается ракеткой, мяч в воздухе"
-      ],
-      [
-        "/works/neuro/neuro-52.jpg",
-        "Девушка с розовыми волосами в кепке с ракеткой у сетки в контровом свете"
-      ],
-      [
-        "/works/neuro/neuro-53.jpg",
-        "Девушка с розовыми волосами красит губы на полу ванной комнаты, плёночный кадр"
-      ],
+      ]
+    ]
+  },
+  {
+    type: "neuro",
+    title: "Нейрофотосессия «Белый лев»",
+    category: "AI · Нейрофотосессия",
+    albumTitle: "Нейрофотосессия «Белый лев»",
+    cover: "/works/neuro/neuro-56.jpg",
+    coverPosition: "center 25%",
+    photos: [
       [
         "/works/neuro/neuro-56.jpg",
         "Девушка в белом пальто прислонилась к белому льву ночью"
@@ -288,9 +338,9 @@ const WORKS = [
   },
   {
     type: "neuro",
-    title: "Беременная нейрофотосессия",
+    title: "Анастасия в ожидании",
     category: "AI · Беременность",
-    albumTitle: "Беременная нейрофотосессия",
+    albumTitle: "Анастасия в ожидании — нейрофотосессия для беременных",
     cover: "/works/neuro/neuro-27.jpg",
     coverPosition: "center 25%",
     photos: [
@@ -325,7 +375,17 @@ const WORKS = [
       [
         "/works/neuro/neuro-34.jpg",
         "Чёрно-белый кадр: беременная блондинка в высокой траве на фоне облаков"
-      ],
+      ]
+    ]
+  },
+  {
+    type: "neuro",
+    title: "Александра в ожидании",
+    category: "AI · Беременность",
+    albumTitle: "Александра в ожидании — нейрофотосессия для беременных",
+    cover: "/works/neuro/neuro-36.jpg",
+    coverPosition: "center 25%",
+    photos: [
       [
         "/works/neuro/neuro-36.jpg",
         "Беременная шатенка в бежевом платье оглядывается в поле на закате"
@@ -338,9 +398,9 @@ const WORKS = [
   },
   {
     type: "brand",
-    title: "Бренд одежды",
+    title: "Бренд одежды Per mè",
     category: "Для брендов",
-    albumTitle: "Фотосессия для бренда одежды",
+    albumTitle: "Фотосессия для бренда одежды Per mè",
     cover: "/works/brand-clothing/brand-03.jpg",
     coverPosition: "center 25%",
     photos: [
@@ -364,9 +424,9 @@ const WORKS = [
   },
   {
     type: "model",
-    title: "Модель",
+    title: "Модель, созданная с нуля",
     category: "AI-модель",
-    albumTitle: "Модель",
+    albumTitle: "AI-модель, созданная с нуля",
     cover: "/works/model/model-05.jpg",
     coverPosition: "center 30%",
     photos: [
