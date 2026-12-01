@@ -15,3 +15,8 @@
 ## 4. Фотосессия «Анастасия»
 - Тип: фото
 - Папка: content/works/anastasia/ (4 фото)
+
+## 5. YouTube
+- Ссылка: https://youtu.be/Z5zKXZOUIFE
+- ID для встраивания: Z5zKXZOUIFE
+- Тип / название / для кого: (ждём описание)
