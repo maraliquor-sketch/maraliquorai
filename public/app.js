@@ -54,17 +54,31 @@ const WORKS = [
   },
   {
     type: 'neuro',
-    title: 'Нейрофотосессия',
+    title: 'Нейрофотосессия №1',
     category: 'AI · Нейрофотосессия',
-    albumTitle: 'Нейрофотосессия',
+    albumTitle: 'Нейрофотосессия №1',
     cover: '/works/neuro/neuro-02.jpg',
     coverPosition: 'center 25%',
     photos: [
       ['/works/neuro/neuro-02.jpg', 'Девушка в белом костюме спускается по трапу частного самолёта'],
       ['/works/neuro/neuro-05.jpg', 'Девушка с розовыми волосами в чёрной маске кошки'],
+      ['/works/neuro/neuro-09.jpg', 'Девушка в образе женщины-кошки на крыше над Парижем'],
+      ['/works/neuro/neuro-08.jpg', 'Девушка в маске кошки тянется вдоль парапета на крыше'],
       ['/works/neuro/neuro-01.jpg', 'Девушка с розовыми волосами в гримёрке со стилистами'],
       ['/works/neuro/neuro-03.jpg', 'Девушка с белыми крыльями ангела, плёночный кадр'],
       ['/works/neuro/neuro-04.jpg', 'Девушка пьёт чай за завтраком рядом с жирафом'],
+    ],
+  },
+  {
+    type: 'neuro',
+    title: 'Нейрофотосессия №2',
+    category: 'AI · Нейрофотосессия',
+    albumTitle: 'Нейрофотосессия №2',
+    cover: '/works/neuro/neuro-06.jpg',
+    coverPosition: 'center 30%',
+    photos: [
+      ['/works/neuro/neuro-06.jpg', 'Девушка в кожаном пиджаке и красных туфлях на улице Нью-Йорка'],
+      ['/works/neuro/neuro-07.jpg', 'Девушка с украшениями прикуривает от спички, тёплый свет'],
     ],
   },
   {
