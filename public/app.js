@@ -654,6 +654,37 @@ const WORKS = [
   {
     type: "filmprep",
     filter: "film",
+    title: "Подготовка сцен для коммерческого ролика",
+    category: "Кадры для AI-ролика",
+    albumTitle: "Создание коммерческого ролика — подготовка сцен",
+    cover: "/works/commercial/commercial-05.jpg",
+    coverPosition: "center 30%",
+    photos: [
+      [
+        "/works/commercial/commercial-05.jpg",
+        "Большая семья радуется у новогодней ёлки, подарки и красные куртки"
+      ],
+      [
+        "/works/commercial/commercial-02.jpg",
+        "Отец и сын смеются у наряженной ёлки"
+      ],
+      [
+        "/works/commercial/commercial-01.jpg",
+        "Пожилой мужчина укутывает жену шарфом у новогодней ёлки"
+      ],
+      [
+        "/works/commercial/commercial-04.jpg",
+        "Девушка помогает девочке надеть сапоги в яркой прихожей"
+      ],
+      [
+        "/works/commercial/commercial-03.jpg",
+        "Девушка с ноутбуком в такси, за окном новогодняя улица"
+      ]
+    ]
+  },
+  {
+    type: "filmprep",
+    filter: "film",
     title: "Подготовка к нейрофильму «Мистер и миссис Смит»",
     category: "Кадры для AI-фильма",
     albumTitle: "Подготовка к нейрофильму «Мистер и миссис Смит» — Кодион и Анастасия Аникина",
